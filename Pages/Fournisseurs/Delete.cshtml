@@ -1,0 +1,44 @@
+﻿@page "{id:int}"
+@model GestionProduits.Pages.Fournisseurs.DeleteModel
+@{
+    ViewData["Title"] = "Supprimer le fournisseur";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h3 class="text-danger">Êtes-vous sûr de vouloir supprimer ce fournisseur ?</h3>
+
+@if (Model.ProduitsCount > 0)
+{
+    <div class="alert alert-warning">
+        <i class="bi bi-exclamation-triangle"></i>
+        Attention ! Ce fournisseur est associé à <strong>@Model.ProduitsCount produit(s)</strong>.
+        Ces produits ne seront pas supprimés, mais leur champ "Fournisseur" sera mis à null.
+    </div>
+}
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Fournisseur.Nom)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Fournisseur.Nom)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Fournisseur.Email)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Fournisseur.Email)</dd>
+
+        <dt class="col-sm-3">Produits associés</dt>
+        <dd class="col-sm-9">
+            <span class="badge bg-warning">@Model.ProduitsCount produit(s)</span>
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="Fournisseur.FournisseurId" />
+        <button type="submit" class="btn btn-danger">
+            <i class="bi bi-trash"></i> Supprimer
+        </button>
+        <a asp-page="./Index" class="btn btn-secondary">
+            <i class="bi bi-x-circle"></i> Annuler
+        </a>
+    </form>
+</div>

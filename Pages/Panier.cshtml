@@ -1,0 +1,210 @@
+﻿@page
+@model GestionProduits.Pages.PanierModel
+@{
+    ViewData["Title"] = "Mon panier";
+}
+
+<div class="container mt-5">
+    <h1 class="display-6 fw-bold mb-4">
+        <i class="bi bi-cart4 me-2"></i>@ViewData["Title"]
+    </h1>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            <i class="bi bi-check-circle me-2"></i>@TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @{
+        // Vérifier si Panier et Items existent
+        var itemsCount = Model.Panier?.Items?.Count ?? 0;
+    }
+
+    @if (itemsCount == 0)
+    {
+        <div class="text-center py-5">
+            <i class="bi bi-cart-x display-1 text-muted"></i>
+            <h3 class="mt-4">Votre panier est vide</h3>
+            <p class="text-muted mb-4">Ajoutez des produits pour commencer vos achats</p>
+            <a asp-page="/Products/Index" class="btn btn-primary btn-lg">
+                <i class="bi bi-shop me-2"></i>Voir les produits
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            <!-- Liste des produits -->
+            <div class="col-lg-8">
+                <div class="card mb-4">
+                    <div class="card-header bg-light">
+                        <h5 class="mb-0">
+                            <i class="bi bi-list-check me-2"></i>Articles (@(Model.Panier?.TotalItems ?? 0))
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        @foreach (var item in Model.Panier?.Items ?? new List<PanierItem>())
+                        {
+                            <div class="row align-items-center mb-4 pb-4 border-bottom" id="item-@item.ProductId">
+                                <!-- Image -->
+                                <div class="col-md-2">
+                                    @if (!string.IsNullOrEmpty(item.ImageUrl))
+                                    {
+                                        <img src="@item.ImageUrl"
+                                             class="img-fluid rounded"
+                                             alt="@item.Nom"
+                                             style="max-height: 100px; object-fit: cover;">
+                                    }
+                                    else
+                                    {
+                                        <div class="bg-light rounded d-flex align-items-center justify-content-center"
+                                             style="width: 100px; height: 100px;">
+                                            <i class="bi bi-image text-muted fs-3"></i>
+                                        </div>
+                                    }
+                                </div>
+
+                                <!-- Détails -->
+                                <div class="col-md-4">
+                                    <h6 class="mb-1">@item.Nom</h6>
+                                    <p class="text-muted small mb-0">Prix unitaire: @item.Prix.ToString("C")</p>
+                                </div>
+
+                                <!-- Quantité -->
+                                <div class="col-md-3">
+                                    <form method="post" class="d-inline">
+                                        <div class="input-group" style="max-width: 150px;">
+                                            <input type="number" name="quantite"
+                                                   value="@item.Quantite" min="1" max="99"
+                                                   class="form-control form-control-sm text-center"
+                                                   onchange="this.form.submit()">
+                                            <input type="hidden" name="productId" value="@item.ProductId" />
+                                            <input type="hidden" name="handler" value="MettreAJour" />
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <!-- Prix et actions -->
+                                <div class="col-md-3 text-end">
+                                    <div class="mb-2">
+                                        <strong>@item.Total.ToString("C")</strong>
+                                    </div>
+                                    <form method="post" class="d-inline">
+                                        <input type="hidden" name="productId" value="@item.ProductId" />
+                                        <input type="hidden" name="handler" value="Retirer" />
+                                        <button type="submit" class="btn btn-outline-danger btn-sm">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        }
+
+                        <!-- Bouton vider panier -->
+                        <div class="text-end mt-3">
+                            <form method="post">
+                                <input type="hidden" name="handler" value="Vider" />
+                                <button type="submit" class="btn btn-outline-secondary"
+                                        onclick="return confirm('Vider tout le panier ?')">
+                                    <i class="bi bi-trash me-2"></i>Vider le panier
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Récapitulatif -->
+            <div class="col-lg-4">
+                <div class="card sticky-top" style="top: 20px;">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-receipt me-2"></i>Récapitulatif
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        @{
+                            var totalPrix = Model.Panier?.TotalPrix ?? 0;
+                        }
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Sous-total:</span>
+                                <span>@totalPrix.ToString("C")</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Livraison:</span>
+                                <span>Gratuite</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Taxes (20%):</span>
+                                <span>@((totalPrix * 0.2m).ToString("C"))</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between fw-bold fs-5">
+                                <span>Total TTC:</span>
+                                <span>@((totalPrix * 1.2m).ToString("C"))</span>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <a asp-page="/Checkout" class="btn btn-success btn-lg">
+                                <i class="bi bi-lock me-2"></i>Passer la commande
+                            </a>
+                            <a asp-page="/Products/Index" class="btn btn-outline-primary">
+                                <i class="bi bi-arrow-left me-2"></i>Continuer mes achats
+                            </a>
+                        </div>
+
+                        <div class="mt-4">
+                            <p class="small text-muted mb-2">
+                                <i class="bi bi-shield-check me-1"></i>
+                                Paiement sécurisé
+                            </p>
+                            <p class="small text-muted mb-0">
+                                <i class="bi bi-truck me-1"></i>
+                                Livraison sous 2-3 jours ouvrables
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Styles {
+    <style>
+        .sticky-top {
+            position: -webkit-sticky;
+            position: sticky;
+        }
+
+        .card-header {
+            border-radius: 10px 10px 0 0 !important;
+        }
+
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+
+            input[type="number"]::-webkit-outer-spin-button,
+            input[type="number"]::-webkit-inner-spin-button {
+                -webkit-appearance: none;
+                margin: 0;
+            }
+
+        .img-fluid.rounded {
+            object-fit: cover;
+        }
+
+        .bg-light.rounded {
+            border: 1px solid #dee2e6;
+        }
+    </style>
+}
+
+@* Ajoutez cette section pour éviter les références null *@
+@using GestionProduits.Models

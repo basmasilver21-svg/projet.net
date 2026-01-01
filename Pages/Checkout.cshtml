@@ -1,0 +1,228 @@
+﻿@page
+@model GestionProduits.Pages.CheckoutModel
+@{
+    ViewData["Title"] = "Finaliser la commande";
+}
+
+<div class="container mt-5">
+    <h1 class="display-6 fw-bold mb-4">
+        <i class="bi bi-credit-card me-2"></i>@ViewData["Title"]
+    </h1>
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show">
+            <i class="bi bi-exclamation-triangle me-2"></i>@TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="row">
+        <!-- Formulaire de commande -->
+        <div class="col-lg-8">
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-person-circle me-2"></i>Informations personnelles
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <form method="post" id="checkoutForm">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Commande.NomComplet" class="form-label fw-bold"></label>
+                                <input asp-for="Commande.NomComplet" class="form-control" required />
+                                <span asp-validation-for="Commande.NomComplet" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Commande.Email" class="form-label fw-bold"></label>
+                                <input asp-for="Commande.Email" type="email" class="form-control" required />
+                                <span asp-validation-for="Commande.Email" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Commande.Telephone" class="form-label fw-bold"></label>
+                            <input asp-for="Commande.Telephone" class="form-control" required />
+                            <span asp-validation-for="Commande.Telephone" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Commande.Adresse" class="form-label fw-bold"></label>
+                            <textarea asp-for="Commande.Adresse" class="form-control" rows="3" required></textarea>
+                            <span asp-validation-for="Commande.Adresse" class="text-danger"></span>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Commande.Ville" class="form-label fw-bold"></label>
+                                <input asp-for="Commande.Ville" class="form-control" required />
+                                <span asp-validation-for="Commande.Ville" class="text-danger"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <label asp-for="Commande.CodePostal" class="form-label fw-bold"></label>
+                                <input asp-for="Commande.CodePostal" class="form-control" required />
+                                <span asp-validation-for="Commande.CodePostal" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Commande.Notes" class="form-label fw-bold">Notes (optionnel)</label>
+                            <textarea asp-for="Commande.Notes" class="form-control" rows="2"
+                                      placeholder="Instructions spéciales, préférences de livraison..."></textarea>
+                            <span asp-validation-for="Commande.Notes" class="text-danger"></span>
+                        </div>
+
+                        <div class="alert alert-info">
+                            <i class="bi bi-info-circle me-2"></i>
+                            Nous vous contacterons dans les 24h pour confirmer votre commande.
+                        </div>
+
+                        <div class="d-flex justify-content-between mt-4">
+                            <a asp-page="/Panier" class="btn btn-outline-secondary">
+                                <i class="bi bi-arrow-left me-2"></i>Retour au panier
+                            </a>
+                            <button type="submit" class="btn btn-success btn-lg" id="confirmBtn">
+                                <i class="bi bi-check-circle me-2"></i>Confirmer la commande
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Récapitulatif du panier -->
+        <div class="col-lg-4">
+            <div class="card sticky-top" style="top: 20px;">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-cart-check me-2"></i>Votre commande
+                    </h5>
+                </div>
+                <div class="card-body">
+                    @{
+                        var panier = Model.Panier;
+                        var total = Model.TotalCommande;
+                    }
+
+                    @if (panier?.Items != null && panier.Items.Any())
+                    {
+                        <div class="mb-3">
+                            @foreach (var item in panier.Items)
+                            {
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="small">@item.Nom x @item.Quantite</span>
+                                    <span class="small">@((item.Prix * item.Quantite).ToString("C"))</span>
+                                </div>
+                            }
+                            <hr>
+                            <div class="d-flex justify-content-between">
+                                <span>Sous-total:</span>
+                                <span>@total.ToString("C")</span>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span>Livraison:</span>
+                                <span>Gratuite</span>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span>Taxes (20%):</span>
+                                <span>@((total * 0.2m).ToString("C"))</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between fw-bold fs-5">
+                                <span>Total TTC:</span>
+                                <span class="text-success">@((total * 1.2m).ToString("C"))</span>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-3">
+                            <i class="bi bi-cart-x text-muted display-6"></i>
+                            <p class="mt-2">Votre panier est vide</p>
+                        </div>
+                    }
+
+                    <div class="alert alert-warning small mt-3">
+                        <i class="bi bi-exclamation-triangle me-2"></i>
+                        Après confirmation, notre équipe vous contactera pour finaliser le paiement.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const confirmBtn = document.getElementById('confirmBtn');
+            const form = document.getElementById('checkoutForm');
+
+            if (confirmBtn) {
+                confirmBtn.addEventListener('click', function(e) {
+                    // Désactiver le bouton pour éviter les doubles clics
+                    this.disabled = true;
+                    this.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Traitement en cours...';
+
+                    // Soumettre le formulaire
+                    form.submit();
+                });
+            }
+
+            // Pré-remplir les champs si l'utilisateur est connecté
+            @if (User.Identity.IsAuthenticated)
+            {
+                        <text>
+                        const nomField = document.querySelector('input[name="Commande.NomComplet"]');
+                        const emailField = document.querySelector('input[name="Commande.Email"]');
+
+                        if (nomField && !nomField.value) {
+                            nomField.value = '@User.Identity.Name';
+                        }
+                        if (emailField && !emailField.value) {
+                            emailField.value = '@User.Identity.Name';
+                        }
+                        </text>
+            }
+        });
+    </script>
+}
+
+@section Styles {
+    <style>
+        .sticky-top {
+            position: -webkit-sticky;
+            position: sticky;
+        }
+
+        .card-header {
+            border-radius: 10px 10px 0 0 !important;
+        }
+
+        .alert-info {
+            background-color: #d1ecf1;
+            border-color: #bee5eb;
+            color: #0c5460;
+        }
+
+        .alert-warning {
+            background-color: #fff3cd;
+            border-color: #ffeaa7;
+            color: #856404;
+        }
+
+        #confirmBtn {
+            transition: all 0.3s ease;
+        }
+
+            #confirmBtn:disabled {
+                opacity: 0.7;
+            }
+    </style>
+}

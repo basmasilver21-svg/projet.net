@@ -1,0 +1,75 @@
+﻿@page
+@model GestionProduits.Areas.Identity.Pages.Account.LogoutModel
+@{
+    ViewData["Title"] = "Déconnexion";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-warning text-white">
+                    <h2 class="mb-0 text-center">
+                        <i class="bi bi-box-arrow-right"></i> @ViewData["Title"]
+                    </h2>
+                </div>
+
+                <div class="card-body text-center">
+                    <div class="mb-4">
+                        <i class="bi bi-question-circle display-1 text-warning"></i>
+                    </div>
+
+                    <h4>Êtes-vous sûr de vouloir vous déconnecter ?</h4>
+
+                    <div class="mt-4">
+                        <form method="post">
+                            <button type="submit" class="btn btn-danger btn-lg me-3">
+                                <i class="bi bi-check-circle"></i> Oui, me déconnecter
+                            </button>
+                            <a asp-page="/Products/Index" class="btn btn-secondary btn-lg">
+                                <i class="bi bi-x-circle"></i> Annuler
+                            </a>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="card-footer text-center text-muted">
+                    <small>Vous serez redirigé après la déconnexion</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        .card {
+            border-radius: 15px;
+            border: none;
+        }
+
+        .card-header {
+            border-radius: 15px 15px 0 0 !important;
+        }
+
+        .btn-lg {
+            padding: 12px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        .btn-danger {
+            background: linear-gradient(135deg, #dc3545, #c82333);
+            border: none;
+        }
+
+            .btn-danger:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+            }
+
+        .display-1 {
+            font-size: 5rem;
+        }
+    </style>
+}

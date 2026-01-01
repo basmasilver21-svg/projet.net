@@ -1,0 +1,54 @@
+﻿@page "{id:int}"
+@model GestionProduits.Pages.Fournisseurs.DetailsModel
+@{
+    ViewData["Title"] = "Détails du fournisseur";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Fournisseur.Nom)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Fournisseur.Nom)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Fournisseur.Adresse)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Fournisseur.Adresse)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Fournisseur.Telephone)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Fournisseur.Telephone)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Fournisseur.Email)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Fournisseur.Email)</dd>
+
+        <dt class="col-sm-3">Produits associés</dt>
+        <dd class="col-sm-9">
+            @if (Model.Produits.Any())
+            {
+                <ul class="list-group">
+                    @foreach (var produit in Model.Produits)
+                    {
+                        <li class="list-group-item">
+                            <a asp-page="/Products/Details" asp-route-id="@produit.ProductId">
+                                @produit.Nom
+                            </a>
+                            <span class="badge bg-secondary ms-2">@produit.Quantite en stock</span>
+                        </li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <span class="text-muted">Aucun produit associé</span>
+            }
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Fournisseur.FournisseurId" class="btn btn-warning">
+        <i class="bi bi-pencil"></i> Modifier
+    </a>
+    <a asp-page="./Index" class="btn btn-secondary">
+        <i class="bi bi-arrow-left"></i> Retour
+    </a>
+</div>

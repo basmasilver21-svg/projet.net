@@ -1,0 +1,52 @@
+﻿@page
+@model GestionProduits.Pages.Fournisseurs.IndexModel
+@{
+    ViewData["Title"] = "Liste des fournisseurs";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    <a asp-page="Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle"></i> Nouveau fournisseur
+    </a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Fournisseurs[0].Nom)</th>
+            <th>@Html.DisplayNameFor(model => model.Fournisseurs[0].Email)</th>
+            <th>@Html.DisplayNameFor(model => model.Fournisseurs[0].Telephone)</th>
+            <th>Nombre de produits</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Fournisseurs)
+        {
+            <tr>
+                <td>
+                    <strong>@Html.DisplayFor(modelItem => item.Nom)</strong><br />
+                    <small class="text-muted">@Html.DisplayFor(modelItem => item.Adresse)</small>
+                </td>
+                <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                <td>@Html.DisplayFor(modelItem => item.Telephone)</td>
+                <td>
+                    <span class="badge bg-primary">@Html.DisplayFor(modelItem => item.NombreProduits)</span>
+                </td>
+                <td>
+                    <a asp-page="./Edit" asp-route-id="@item.FournisseurId" class="btn btn-warning btn-sm">
+                        <i class="bi bi-pencil"></i>
+                    </a>
+                    <a asp-page="./Details" asp-route-id="@item.FournisseurId" class="btn btn-info btn-sm">
+                        <i class="bi bi-eye"></i>
+                    </a>
+                    <a asp-page="./Delete" asp-route-id="@item.FournisseurId" class="btn btn-danger btn-sm">
+                        <i class="bi bi-trash"></i>
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

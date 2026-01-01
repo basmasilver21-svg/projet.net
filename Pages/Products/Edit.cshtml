@@ -1,0 +1,134 @@
+﻿@page "{id:int}"
+@model GestionProduits.Pages.Products.EditModel
+@{
+    ViewData["Title"] = "Modifier le produit";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Product.ProductId" />
+
+            <div class="form-group mb-3">
+                <label asp-for="Product.Nom" class="form-label"></label>
+                <input asp-for="Product.Nom" class="form-control" />
+                <span asp-validation-for="Product.Nom" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Product.Description" class="form-label"></label>
+                <textarea asp-for="Product.Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Product.Description" class="text-danger"></span>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="Product.Prix" class="form-label"></label>
+                        <input asp-for="Product.Prix" class="form-control" type="number" step="0.01" />
+                        <span asp-validation-for="Product.Prix" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group mb-3">
+                        <label asp-for="Product.Quantite" class="form-label"></label>
+                        <input asp-for="Product.Quantite" class="form-control" type="number" />
+                        <span asp-validation-for="Product.Quantite" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Product.Categorie" class="form-label"></label>
+                <input asp-for="Product.Categorie" class="form-control" />
+                <span asp-validation-for="Product.Categorie" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Product.FournisseurId" class="form-label"></label>
+                <select asp-for="Product.FournisseurId" class="form-control" asp-items="@Model.Fournisseurs">
+                    <option value="">-- Aucun fournisseur --</option>
+                </select>
+                <span asp-validation-for="Product.FournisseurId" class="text-danger"></span>
+            </div>
+
+            <!-- Affichage de l'image actuelle -->
+            <div class="form-group mb-3">
+                <label class="form-label">Image actuelle</label>
+                <div>
+                    @if (!string.IsNullOrEmpty(Model.Product.ImageFileName))
+                    {
+                        <img src="@Model.Product.ImageUrl" class="img-thumbnail mb-2" style="max-width: 200px;" />
+                        <br />
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="deleteImage" name="deleteImage" />
+                            <label class="form-check-label" for="deleteImage">
+                                Supprimer l'image actuelle
+                            </label>
+                        </div>
+                    }
+                    else
+                    {
+                        <span class="text-muted">Aucune image</span>
+                    }
+                </div>
+            </div>
+
+            <!-- Upload de nouvelle image -->
+            <div class="form-group mb-3">
+                <label asp-for="Product.ImageFile" class="form-label">Nouvelle image</label>
+                <input asp-for="Product.ImageFile" class="form-control" type="file" accept="image/*" />
+                <span asp-validation-for="Product.ImageFile" class="text-danger"></span>
+                <small class="text-muted">
+                    Laisser vide pour conserver l'image actuelle.
+                </small>
+                <div class="mt-2">
+                    <img id="imagePreview" class="img-thumbnail d-none" style="max-width: 200px;" />
+                </div>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Product.DateAjout" class="form-label"></label>
+                <input asp-for="Product.DateAjout" class="form-control" readonly />
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-save"></i> Enregistrer
+                </button>
+                <a asp-page="./Index" class="btn btn-secondary">
+                    <i class="bi bi-arrow-left"></i> Annuler
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        // Prévisualisation de l'image
+        document.getElementById('Product_ImageFile').addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById('imagePreview');
+
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    preview.src = e.target.result;
+                    preview.classList.remove('d-none');
+                }
+                reader.readAsDataURL(file);
+            } else {
+                preview.classList.add('d-none');
+            }
+        });
+    </script>
+}

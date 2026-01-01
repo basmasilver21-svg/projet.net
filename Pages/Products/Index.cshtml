@@ -1,0 +1,583 @@
+﻿@page
+@model GestionProduits.Pages.Products.IndexModel
+@{
+    ViewData["Title"] = "Liste des produits";
+}
+
+<div class="container">
+    <!-- Header avec titre et bouton -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4">
+        <div class="mb-3 mb-md-0">
+            <h1 class="display-6 fw-bold text-dark mb-2">
+                <i class="bi bi-box-seam me-2"></i>@ViewData["Title"]
+            </h1>
+            <p class="text-muted mb-0">
+                <i class="bi bi-info-circle me-1"></i>
+                Gérez et consultez votre inventaire en temps réel
+            </p>
+        </div>
+
+        @if (User.IsInRole("Admin"))
+        {
+            <a asp-page="Create" class="btn btn-primary btn-lg">
+                <i class="bi bi-plus-circle me-2"></i>Ajouter un produit
+            </a>
+        }
+    </div>
+
+    <!-- Filtres de recherche améliorés -->
+    <div class="card mb-4 border-0 shadow-sm">
+        <div class="card-header bg-gradient-primary text-white">
+            <h5 class="mb-0">
+                <i class="bi bi-funnel me-2"></i>Filtres et recherche
+            </h5>
+        </div>
+        <div class="card-body">
+            <form method="get" class="row g-3">
+                <div class="col-md-4">
+                    <div class="input-group input-group-lg">
+                        <span class="input-group-text bg-light">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" name="search" class="form-control"
+                               placeholder="Rechercher un produit..." value="@Model.CurrentFilter">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="input-group input-group-lg">
+                        <span class="input-group-text bg-light">
+                            <i class="bi bi-tags"></i>
+                        </span>
+                        <select name="categorie" class="form-select" asp-items="@Model.Categories">
+                            <option value="">Toutes les catégories</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="input-group input-group-lg">
+                        <span class="input-group-text bg-light">
+                            <i class="bi bi-truck"></i>
+                        </span>
+                        <select name="fournisseur" class="form-select" asp-items="@Model.FournisseursList">
+                            <option value="">Tous les fournisseurs</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-primary btn-lg w-100 h-100">
+                        <i class="bi bi-filter me-2"></i>Filtrer
+                    </button>
+                </div>
+            </form>
+
+            <!-- Options de tri -->
+            <div class="mt-3 d-flex flex-wrap justify-content-between align-items-center">
+                <div class="text-muted small">
+                    <i class="bi bi-grid me-1"></i>
+                    <span id="productCount">@Model.Products.Count produits trouvés</span>
+                    @if (!string.IsNullOrEmpty(Model.CurrentFilter))
+                    {
+                        <span class="ms-2">• Recherche: "@Model.CurrentFilter"</span>
+                    }
+                </div>
+
+                <div class="dropdown mt-2 mt-md-0">
+                    <button class="btn btn-outline-secondary dropdown-toggle" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-sort-down me-2"></i>Trier par
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="?sortOrder=@Model.NameSort&search=@Model.CurrentFilter&categorie=@Model.CategorieFilter&fournisseur=@Model.FournisseurFilter">
+                                <i class="bi bi-sort-alpha-down me-2"></i>Nom A-Z
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="?sortOrder=@Model.PriceSort&search=@Model.CurrentFilter&categorie=@Model.CategorieFilter&fournisseur=@Model.FournisseurFilter">
+                                <i class="bi bi-sort-numeric-down me-2"></i>Prix croissant
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="?sortOrder=date_desc&search=@Model.CurrentFilter&categorie=@Model.CategorieFilter&fournisseur=@Model.FournisseurFilter">
+                                <i class="bi bi-calendar-event me-2"></i>Plus récent
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="?sortOrder=Fournisseur&search=@Model.CurrentFilter&categorie=@Model.CategorieFilter&fournisseur=@Model.FournisseurFilter">
+                                <i class="bi bi-truck me-2"></i>Fournisseur
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Affichage des produits en cartes -->
+    @if (Model.Products != null && Model.Products.Any())
+    {
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4" id="productsGrid">
+            @foreach (var product in Model.Products)
+            {
+                <div class="col">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <!-- Image du produit -->
+                        <div class="position-relative overflow-hidden" style="height: 200px;">
+                            <img src="@product.ImageUrl"
+                                 class="card-img-top h-100 w-100"
+                                 alt="@product.Nom"
+                                 style="object-fit: cover;"
+                                 onerror="this.src='https://via.placeholder.com/400x200/e9ecef/6c757d?text=Image+non+disponible'">
+
+                            <!-- Badge catégorie -->
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <span class="badge bg-info text-white shadow-sm">
+                                    @product.Categorie
+                                </span>
+                            </div>
+
+                            <!-- Badge stock -->
+                            <div class="position-absolute top-0 start-0 m-3">
+                                @if (product.Quantite <= 5)
+                                {
+                                    <span class="badge bg-danger shadow-sm">
+                                        <i class="bi bi-exclamation-triangle me-1"></i> @product.Quantite
+                                    </span>
+                                }
+                                else if (product.Quantite <= 10)
+                                {
+                                    <span class="badge bg-warning text-dark shadow-sm">
+                                        <i class="bi bi-exclamation-circle me-1"></i> @product.Quantite
+                                    </span>
+                                }
+                                else if (product.Quantite <= 0)
+                                {
+                                    <span class="badge bg-secondary shadow-sm">
+                                        <i class="bi bi-x-circle me-1"></i> Épuisé
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success shadow-sm">
+                                        <i class="bi bi-check-circle me-1"></i> @product.Quantite
+                                    </span>
+                                }
+                            </div>
+                        </div>
+
+                        <!-- Corps de la carte -->
+                        <div class="card-body d-flex flex-column p-4">
+                            <h5 class="card-title text-dark fw-bold mb-2" style="min-height: 3rem;">
+                                @product.Nom
+                            </h5>
+
+                            <p class="card-text text-muted small mb-3 flex-grow-1">
+                                @if (!string.IsNullOrEmpty(product.Description))
+                                {
+                                    @product.Description.Substring(0, Math.Min(80, product.Description.Length))
+                                    @if (product.Description.Length > 80)
+                                    {
+                                        <span>...</span>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="fst-italic text-muted">Aucune description</span>
+                                }
+                            </p>
+
+                            <!-- Prix et fournisseur -->
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h4 class="text-primary fw-bold mb-0">
+                                        @product.Prix.ToString("C")
+                                    </h4>
+                                    @if (product.Fournisseur != null)
+                                    {
+                                        <small class="text-muted">
+                                            <i class="bi bi-truck me-1"></i>
+                                            <span class="fw-medium">@product.Fournisseur.Nom</span>
+                                        </small>
+                                    }
+                                </div>
+
+                                <div class="small text-muted mb-3">
+                                    <i class="bi bi-calendar3 me-1"></i>
+                                    Ajouté le @product.DateAjout.ToString("dd/MM/yyyy")
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="card-footer bg-transparent border-top-0 pt-0 pb-4 px-4">
+                            <div class="d-flex justify-content-between align-items-center gap-2">
+                                <a asp-page="./Details" asp-route-id="@product.ProductId"
+                                   class="btn btn-outline-info btn-sm flex-grow-1">
+                                    <i class="bi bi-eye me-1"></i> Détails
+                                </a>
+
+                                <!-- AJOUT: Bouton Ajouter au panier -->
+                                @if (product.Quantite > 0)
+                                {
+                                    <a asp-page="/Products/AjouterAuPanier"
+                                       asp-route-id="@product.ProductId"
+                                       class="btn btn-success btn-sm flex-grow-1">
+                                        <i class="bi bi-cart-plus me-1"></i> Panier
+                                    </a>
+                                }
+                                else
+                                {
+                                    <button class="btn btn-secondary btn-sm flex-grow-1" disabled>
+                                        <i class="bi bi-cart-x me-1"></i> Épuisé
+                                    </button>
+                                }
+
+                                @if (User.IsInRole("Admin"))
+                                {
+                                    <div class="btn-group">
+                                        <a asp-page="./Edit" asp-route-id="@product.ProductId"
+                                           class="btn btn-outline-warning btn-sm">
+                                            <i class="bi bi-pencil"></i>
+                                        </a>
+                                        <a asp-page="./Delete" asp-route-id="@product.ProductId"
+                                           class="btn btn-outline-danger btn-sm">
+                                            <i class="bi bi-trash"></i>
+                                        </a>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <!-- Pagination améliorée -->
+        @if (Model.Products.TotalPages > 1)
+        {
+            <nav aria-label="Navigation des pages" class="mt-5">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+                            <div class="text-muted mb-3 mb-md-0">
+                                <i class="bi bi-info-circle me-1"></i>
+                                Page @Model.Products.PageIndex sur @Model.Products.TotalPages
+                                • @Model.Products.Count produits affichés
+                            </div>
+
+                            <ul class="pagination justify-content-center mb-0">
+                                <li class="page-item @(!Model.Products.HasPreviousPage ? "disabled" : "")">
+                                    <a class="page-link"
+                                       href="@Url.Page("./Index", new { pageIndex = Model.Products.PageIndex - 1, currentFilter = Model.CurrentFilter, categorie = Model.CategorieFilter, fournisseur = Model.FournisseurFilter, sortOrder = Model.CurrentSort })">
+                                        <i class="bi bi-chevron-left"></i> Précédent
+                                    </a>
+                                </li>
+
+                                @for (int i = 1; i <= Model.Products.TotalPages; i++)
+                                {
+                                    <li class="page-item @(i == Model.Products.PageIndex ? "active" : "")">
+                                        <a class="page-link"
+                                           href="@Url.Page("./Index", new { pageIndex = i, currentFilter = Model.CurrentFilter, categorie = Model.CategorieFilter, fournisseur = Model.FournisseurFilter, sortOrder = Model.CurrentSort })">
+                                            @i
+                                        </a>
+                                    </li>
+                                }
+
+                                <li class="page-item @(!Model.Products.HasNextPage ? "disabled" : "")">
+                                    <a class="page-link"
+                                       href="@Url.Page("./Index", new { pageIndex = Model.Products.PageIndex + 1, currentFilter = Model.CurrentFilter, categorie = Model.CategorieFilter, fournisseur = Model.FournisseurFilter, sortOrder = Model.CurrentSort })">
+                                        Suivant <i class="bi bi-chevron-right"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        }
+    }
+    else
+    {
+        <!-- État vide amélioré -->
+        <div class="text-center py-5">
+            <div class="card border-0 shadow-sm" style="max-width: 500px; margin: 0 auto;">
+                <div class="card-body py-5">
+                    <div class="mb-4">
+                        <i class="bi bi-inboxes display-1 text-muted"></i>
+                    </div>
+                    <h3 class="mb-3">Aucun produit trouvé</h3>
+                    <p class="text-muted mb-4">
+                        @if (!string.IsNullOrEmpty(Model.CurrentFilter))
+                        {
+                            <span>Aucun résultat pour "<strong class="text-primary">@Model.CurrentFilter</strong>"</span>
+                        }
+                        else
+                        {
+                            <span>Commencez par ajouter votre premier produit</span>
+                        }
+                    </p>
+                    <div class="d-flex justify-content-center gap-3">
+                        @if (User.IsInRole("Admin") && string.IsNullOrEmpty(Model.CurrentFilter))
+                        {
+                            <a asp-page="Create" class="btn btn-primary">
+                                <i class="bi bi-plus-circle me-2"></i>Ajouter un produit
+                            </a>
+                        }
+                        @if (!string.IsNullOrEmpty(Model.CurrentFilter))
+                        {
+                            <a asp-page="./Index" class="btn btn-outline-secondary">
+                                <i class="bi bi-x-circle me-2"></i>Effacer la recherche
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Styles {
+    <style>
+        /* Animation des cartes */
+        .product-card {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            border: 1px solid rgba(0,0,0,0.05);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: cardFadeIn 0.5s ease forwards;
+        }
+
+        @@keyframes cardFadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+        }
+
+        /* Délai d'animation pour chaque carte */
+        .product-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .product-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .product-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .product-card:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+
+        .product-card:nth-child(5) {
+            animation-delay: 0.5s;
+        }
+
+        .product-card:nth-child(6) {
+            animation-delay: 0.6s;
+        }
+
+        /* Style pour l'image de produit */
+        .card-img-top {
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+
+        /* Badge personnalisé */
+        .badge {
+            font-size: 0.8em;
+            padding: 6px 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-weight: 500;
+        }
+
+        /* Boutons d'action */
+        .btn-outline-info:hover {
+            background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+            color: white;
+            border-color: #17a2b8;
+        }
+
+        .btn-outline-warning:hover {
+            background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+            color: white;
+            border-color: #f39c12;
+        }
+
+        .btn-outline-danger:hover {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            border-color: #e74c3c;
+        }
+
+        /* Dégradé pour le header des filtres */
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%) !important;
+        }
+
+        /* Responsive */
+        @@media (max-width: 768px) {
+            .product-card:hover {
+                transform: translateY(-4px);
+            }
+
+            .row-cols-md-2 > * {
+                flex: 0 0 auto;
+                width: 100%;
+            }
+
+            h1.display-6 {
+                font-size: 1.75rem;
+            }
+            /* Ajustement des boutons sur mobile */
+            .card-footer .d-flex {
+                flex-direction: column;
+                gap: 0.5rem !important;
+            }
+
+            .card-footer .btn {
+                width: 100%;
+                margin-bottom: 0.25rem;
+            }
+
+            .card-footer .btn-group {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @@media (max-width: 576px) {
+            .row-cols-1 > * {
+                flex: 0 0 auto;
+                width: 100%;
+            }
+
+            .card-body {
+                padding: 1.25rem !important;
+            }
+        }
+
+        /* Animation de chargement */
+        #productsGrid {
+            animation: gridFadeIn 0.8s ease-out;
+        }
+
+        @@keyframes gridFadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Style spécifique pour le bouton panier */
+        .btn-success {
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            border-color: #27ae60;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+            .btn-success:hover {
+                background: linear-gradient(135deg, #27ae60 0%, #219653 100%);
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+            }
+
+            .btn-success:disabled,
+            .btn-secondary:disabled {
+                opacity: 0.6;
+                cursor: not-allowed;
+            }
+    </style>
+}
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mettre à jour le compteur de produits
+            const productCards = document.querySelectorAll('.product-card');
+            const productCountElement = document.getElementById('productCount');
+
+            if (productCountElement && productCards.length > 0) {
+                productCountElement.textContent = `${productCards.length} produits trouvés`;
+            }
+
+            // Animation au scroll pour les cartes
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, observerOptions);
+
+            // Observer chaque carte
+            productCards.forEach(card => {
+                card.style.animationPlayState = 'paused';
+                observer.observe(card);
+            });
+
+            // Effet hover sur mobile
+            if ('ontouchstart' in window) {
+                productCards.forEach(card => {
+                    card.addEventListener('touchstart', function() {
+                        this.style.transform = 'translateY(-4px) scale(1.01)';
+                        this.style.boxShadow = '0 10px 20px rgba(0,0,0,0.12)';
+                    });
+
+                    card.addEventListener('touchend', function() {
+                        setTimeout(() => {
+                            this.style.transform = '';
+                            this.style.boxShadow = '';
+                        }, 300);
+                    });
+                });
+            }
+
+            // Mise à jour du compteur après filtrage
+            document.querySelector('form')?.addEventListener('submit', function() {
+                setTimeout(() => {
+                    const count = document.querySelectorAll('.product-card').length;
+                    if (productCountElement) {
+                        productCountElement.textContent = `${count} produits trouvés`;
+                    }
+                }, 500);
+            });
+
+            // Animation pour les boutons panier
+            const panierButtons = document.querySelectorAll('a[href*="AjouterAuPanier"]');
+            panierButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    if (this.classList.contains('disabled')) {
+                        e.preventDefault();
+                        return;
+                    }
+
+                    // Petite animation au clic
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 200);
+                });
+            });
+        });
+    </script>
+}

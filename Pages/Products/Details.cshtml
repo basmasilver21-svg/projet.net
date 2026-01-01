@@ -1,0 +1,87 @@
+﻿@page "{id:int}"
+@model GestionProduits.Pages.Products.DetailsModel
+@{
+    ViewData["Title"] = "Détails du produit";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div class="row">
+    <div class="col-md-4">
+        <!-- Image du produit -->
+        <div class="card mb-3">
+            <img src="@Model.Product.ImageUrl" class="card-img-top" alt="@Model.Product.Nom"
+                 style="max-height: 300px; object-fit: contain;" />
+            <div class="card-body">
+                <h5 class="card-title">@Html.DisplayFor(model => model.Product.Nom)</h5>
+                <p class="card-text">@Html.DisplayFor(model => model.Product.Description)</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <dl class="row">
+            <dt class="col-sm-4">Prix</dt>
+            <dd class="col-sm-8">
+                <h4 class="text-primary">@Html.DisplayFor(model => model.Product.Prix) €</h4>
+            </dd>
+
+            <dt class="col-sm-4">Quantité en stock</dt>
+            <dd class="col-sm-8">
+                @if (Model.Product.Quantite <= 5)
+                {
+                    <span class="badge bg-danger fs-6">@Model.Product.Quantite</span>
+                }
+                else if (Model.Product.Quantite <= 10)
+                {
+                    <span class="badge bg-warning fs-6">@Model.Product.Quantite</span>
+                }
+                else
+                {
+                    <span class="badge bg-success fs-6">@Model.Product.Quantite</span>
+                }
+            </dd>
+
+            <dt class="col-sm-4">Catégorie</dt>
+            <dd class="col-sm-8">
+                <span class="badge bg-info">@Html.DisplayFor(model => model.Product.Categorie)</span>
+            </dd>
+
+            <dt class="col-sm-4">Fournisseur</dt>
+            <dd class="col-sm-8">
+                @if (Model.Product.Fournisseur != null)
+                {
+                    <a asp-page="/Fournisseurs/Details" asp-route-id="@Model.Product.Fournisseur.FournisseurId"
+                       class="text-decoration-none">
+                        <span class="badge bg-secondary">@Model.Product.Fournisseur.Nom</span>
+                    </a>
+                }
+                else
+                {
+                    <span class="text-muted">Aucun fournisseur</span>
+                }
+            </dd>
+
+            <dt class="col-sm-4">Date d'ajout</dt>
+            <dd class="col-sm-8">@Model.Product.DateAjout.ToString("dd/MM/yyyy")</dd>
+
+            <dt class="col-sm-4">ID Produit</dt>
+            <dd class="col-sm-8">@Model.Product.ProductId</dd>
+        </dl>
+
+        <div class="mt-4">
+            @if (User.IsInRole("Admin"))
+            {
+                <a asp-page="./Edit" asp-route-id="@Model.Product.ProductId" class="btn btn-warning">
+                    <i class="bi bi-pencil"></i> Modifier
+                </a>
+                <a asp-page="./Delete" asp-route-id="@Model.Product.ProductId" class="btn btn-danger">
+                    <i class="bi bi-trash"></i> Supprimer
+                </a>
+            }
+            <a asp-page="./Index" class="btn btn-secondary">
+                <i class="bi bi-arrow-left"></i> Retour à la liste
+            </a>
+        </div>
+    </div>
+</div>

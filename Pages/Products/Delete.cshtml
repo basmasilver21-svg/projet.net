@@ -1,0 +1,278 @@
+﻿@page "{id:int}"
+@model GestionProduits.Pages.Products.DeleteModel
+@{
+    ViewData["Title"] = "Supprimer le produit";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h2 class="mb-0">
+                        <i class="bi bi-exclamation-triangle"></i> @ViewData["Title"]
+                    </h2>
+                </div>
+
+                <div class="card-body">
+                    <div class="alert alert-danger" role="alert">
+                        <h4 class="alert-heading">
+                            <i class="bi bi-exclamation-octagon"></i> Attention !
+                        </h4>
+                        <p class="mb-0">
+                            Êtes-vous sûr de vouloir supprimer ce produit ? Cette action est irréversible.
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <!-- Image du produit -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card">
+                                <img src="@Model.Product.ImageUrl"
+                                     class="card-img-top"
+                                     alt="@Model.Product.Nom"
+                                     style="max-height: 250px; object-fit: contain;" />
+                                <div class="card-body text-center">
+                                    <span class="badge bg-@(Model.Product.Quantite > 10 ? "success" : Model.Product.Quantite > 5 ? "warning" : "danger") rounded-pill px-3">
+                                        Stock: @Model.Product.Quantite
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Détails du produit -->
+                        <div class="col-md-8">
+                            <dl class="row">
+                                <dt class="col-sm-4">Nom</dt>
+                                <dd class="col-sm-8">
+                                    <strong class="fs-5">@Html.DisplayFor(model => model.Product.Nom)</strong>
+                                </dd>
+
+                                <dt class="col-sm-4">Description</dt>
+                                <dd class="col-sm-8">@Html.DisplayFor(model => model.Product.Description)</dd>
+
+                                <dt class="col-sm-4">Prix</dt>
+                                <dd class="col-sm-8">
+                                    <span class="badge bg-primary fs-6">@Html.DisplayFor(model => model.Product.Prix) €</span>
+                                </dd>
+
+                                <dt class="col-sm-4">Catégorie</dt>
+                                <dd class="col-sm-8">
+                                    <span class="badge bg-info text-dark">@Html.DisplayFor(model => model.Product.Categorie)</span>
+                                </dd>
+
+                                @if (Model.Product.Fournisseur != null)
+                                {
+                                    <dt class="col-sm-4">Fournisseur</dt>
+                                    <dd class="col-sm-8">
+                                        <span class="badge bg-secondary">
+                                            <i class="bi bi-truck"></i> @Model.Product.Fournisseur.Nom
+                                        </span>
+                                    </dd>
+                                }
+
+                                <dt class="col-sm-4">Date d'ajout</dt>
+                                <dd class="col-sm-8">@Model.Product.DateAjout.ToString("dd/MM/yyyy HH:mm")</dd>
+
+                                @if (!string.IsNullOrEmpty(Model.Product.ImageFileName))
+                                {
+                                    <dt class="col-sm-4">Image</dt>
+                                    <dd class="col-sm-8">
+                                        <small class="text-muted">L'image sera également supprimée</small>
+                                    </dd>
+                                }
+                            </dl>
+
+                            <!-- Avertissements spéciaux -->
+                            @if (Model.Product.Quantite > 0)
+                            {
+                                <div class="alert alert-warning mt-3">
+                                    <i class="bi bi-info-circle"></i>
+                                    Ce produit a encore <strong>@Model.Product.Quantite unité(s)</strong> en stock.
+                                    La suppression entraînera la perte de ces données.
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer bg-light">
+                    <!-- Formulaire principal -->
+                    <form method="post" id="deleteForm">
+                        <input type="hidden" asp-for="Product.ProductId" id="productId" />
+
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <a asp-page="./Index" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-left"></i> Annuler
+                                </a>
+                            </div>
+
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                <!-- Bouton pour afficher la confirmation -->
+                                <button type="button"
+                                        class="btn btn-danger"
+                                        onclick="showFinalConfirmation()">
+                                    <i class="bi bi-trash"></i> Supprimer le produit
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Modal de confirmation -->
+                        <div class="modal fade" id="confirmModal" tabindex="-1">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header bg-danger text-white">
+                                        <h5 class="modal-title">
+                                            <i class="bi bi-exclamation-triangle-fill"></i> Confirmation finale
+                                        </h5>
+                                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>
+                                            Vous êtes sur le point de supprimer définitivement le produit :
+                                        </p>
+                                        <div class="alert alert-danger">
+                                            <h5><strong>"@Model.Product.Nom"</strong></h5>
+                                            <p class="mb-1">ID: @Model.Product.ProductId</p>
+                                            <p class="mb-0">Prix: @Model.Product.Prix.ToString("C")</p>
+                                        </div>
+                                        <p class="text-danger">
+                                            <i class="bi bi-exclamation-triangle"></i>
+                                            Cette action est irréversible et ne peut pas être annulée.
+                                        </p>
+                                        <div class="form-check mb-3">
+                                            <input class="form-check-input" type="checkbox" id="confirmDeleteCheck">
+                                            <label class="form-check-label" for="confirmDeleteCheck">
+                                                Je comprends les conséquences de cette suppression
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                                            <i class="bi bi-x-circle"></i> Annuler
+                                        </button>
+                                        <button type="submit" class="btn btn-danger" id="confirmDeleteBtn" disabled>
+                                            <i class="bi bi-check-circle"></i> Confirmer la suppression
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Gérer la case à cocher de confirmation
+            const confirmCheck = document.getElementById('confirmDeleteCheck');
+            const confirmBtn = document.getElementById('confirmDeleteBtn');
+
+            if (confirmCheck && confirmBtn) {
+                confirmCheck.addEventListener('change', function() {
+                    confirmBtn.disabled = !this.checked;
+                });
+            }
+
+            // Gérer la soumission du formulaire
+            const deleteForm = document.getElementById('deleteForm');
+            if (deleteForm) {
+                deleteForm.addEventListener('submit', function(e) {
+                    // Afficher un loader pendant la suppression
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    if (submitBtn) {
+                        submitBtn.innerHTML = '<i class="bi bi-hourglass-split"></i> Suppression en cours...';
+                        submitBtn.disabled = true;
+                    }
+
+                    // Ajouter un délai pour laisser l'utilisateur voir le message
+                    setTimeout(() => {
+                        // Rien à faire ici, la soumission continue normalement
+                    }, 1000);
+                });
+            }
+
+            // Prévenir la soumission accidentelle avec la touche Entrée
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA' && e.target.tagName !== 'BUTTON') {
+                    e.preventDefault();
+                }
+            });
+        });
+
+        // Afficher la modal de confirmation
+        function showFinalConfirmation() {
+            const modal = new bootstrap.Modal(document.getElementById('confirmModal'));
+            modal.show();
+
+            // Réinitialiser la case à cocher
+            const confirmCheck = document.getElementById('confirmDeleteCheck');
+            const confirmBtn = document.getElementById('confirmDeleteBtn');
+            if (confirmCheck && confirmBtn) {
+                confirmCheck.checked = false;
+                confirmBtn.disabled = true;
+            }
+        }
+
+        // Version alternative simplifiée sans modal
+        function confirmDeleteSimplified() {
+            if (confirm('Êtes-vous sûr de vouloir supprimer ce produit ? Cette action est irréversible.')) {
+                // Afficher un message de confirmation
+                const productName = '@Model.Product.Nom';
+                if (confirm('Dernière confirmation : Supprimer définitivement "' + productName + '" ?')) {
+                    // Soumettre le formulaire
+                    document.getElementById('deleteForm').submit();
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+        .card-header {
+            border-radius: 10px 10px 0 0 !important;
+        }
+
+        .alert {
+            border-radius: 8px;
+        }
+
+        .btn-danger {
+            background: linear-gradient(135deg, #dc3545, #c82333);
+            border: none;
+        }
+
+            .btn-danger:hover {
+                background: linear-gradient(135deg, #c82333, #bd2130);
+                transform: translateY(-2px);
+                transition: all 0.2s ease;
+            }
+
+        dt {
+            font-weight: 600;
+            color: #495057;
+        }
+
+        dd {
+            color: #212529;
+        }
+
+        .modal-content {
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .modal-header {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+}

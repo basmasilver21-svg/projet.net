@@ -1,0 +1,343 @@
+﻿@page
+@using GestionProduits.Models
+
+@model GestionProduits.Pages.Commandes.IndexModel
+@{
+    ViewData["Title"] = "Gestion des commandes";
+}
+
+<div class="container mt-5">
+    <h1 class="display-6 fw-bold mb-4">
+        <i class="bi bi-clipboard-check me-2"></i>@ViewData["Title"]
+    </h1>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            <i class="bi bi-check-circle me-2"></i>@TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show">
+            <i class="bi bi-exclamation-triangle me-2"></i>@TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Filtres et recherche -->
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">
+                <i class="bi bi-funnel me-2"></i>Filtres
+            </h5>
+        </div>
+        <div class="card-body">
+            <form method="get" class="row g-3">
+                <div class="col-md-5">
+                    <div class="input-group">
+                        <span class="input-group-text">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" name="SearchString" class="form-control"
+                               placeholder="Rechercher par numéro, nom, email..."
+                               value="@Model.SearchString">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <select name="StatutFilter" class="form-select" onchange="this.form.submit()">
+                        <option value="">Tous les statuts</option>
+                        <option value="EnAttente" selected="@(Model.StatutFilter == "EnAttente")">En attente</option>
+                        <option value="Confirmee" selected="@(Model.StatutFilter == "Confirmee")">Confirmée</option>
+                        <option value="Expedition" selected="@(Model.StatutFilter == "Expedition")">Expédiée</option>
+                        <option value="Livree" selected="@(Model.StatutFilter == "Livree")">Livrée</option>
+                        <option value="Annulee" selected="@(Model.StatutFilter == "Annulee")">Annulée</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="bi bi-filter me-2"></i>Filtrer
+                    </button>
+                </div>
+            </form>
+
+            <!-- Boutons de tri -->
+            <div class="mt-3">
+                <div class="btn-group" role="group">
+                    <a asp-page="./Index"
+                       asp-route-SortOrder="date_desc"
+                       asp-route-SearchString="@Model.SearchString"
+                       asp-route-StatutFilter="@Model.StatutFilter"
+                       class="btn btn-outline-secondary btn-sm @(Model.SortOrder == "date_desc" || string.IsNullOrEmpty(Model.SortOrder) ? "active" : "")">
+                        <i class="bi bi-arrow-down"></i> Plus récentes
+                    </a>
+                    <a asp-page="./Index"
+                       asp-route-SortOrder="date_asc"
+                       asp-route-SearchString="@Model.SearchString"
+                       asp-route-StatutFilter="@Model.StatutFilter"
+                       class="btn btn-outline-secondary btn-sm @(Model.SortOrder == "date_asc" ? "active" : "")">
+                        <i class="bi bi-arrow-up"></i> Plus anciennes
+                    </a>
+                    <a asp-page="./Index"
+                       asp-route-SortOrder="total_desc"
+                       asp-route-SearchString="@Model.SearchString"
+                       asp-route-StatutFilter="@Model.StatutFilter"
+                       class="btn btn-outline-secondary btn-sm @(Model.SortOrder == "total_desc" ? "active" : "")">
+                        <i class="bi bi-currency-dollar"></i> Montant élevé
+                    </a>
+                    <a asp-page="./Index"
+                       asp-route-SortOrder="total_asc"
+                       asp-route-SearchString="@Model.SearchString"
+                       asp-route-StatutFilter="@Model.StatutFilter"
+                       class="btn btn-outline-secondary btn-sm @(Model.SortOrder == "total_asc" ? "active" : "")">
+                        <i class="bi bi-currency-dollar"></i> Montant faible
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tableau des commandes -->
+    <div class="card">
+        <div class="card-header bg-light">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">
+                    <i class="bi bi-list-ul me-2"></i>Liste des commandes (@Model.Commandes.Count)
+                </h5>
+                @if (User.IsInRole("Admin"))
+                {
+                    <span class="badge bg-primary">
+                        <i class="bi bi-person-gear me-1"></i>Vue administrateur
+                    </span>
+                }
+                else
+                {
+                    <span class="badge bg-info">
+                        <i class="bi bi-person me-1"></i>Mes commandes
+                    </span>
+                }
+            </div>
+        </div>
+
+        @if (Model.Commandes.Any())
+        {
+            <div class="table-responsive">
+                <table class="table table-hover mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>N° Commande</th>
+                            <th>Client</th>
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <th>Utilisateur</th>
+                            }
+                            <th>Date</th>
+                            <th>Articles</th>
+                            <th>Total</th>
+                            <th>Statut</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var commande in Model.Commandes)
+                        {
+                            <tr>
+                                <td>
+                                    <strong>@commande.NumeroCommande</strong>
+                                </td>
+                                <td>
+                                    <div>@commande.NomComplet</div>
+                                    <small class="text-muted">@commande.Email</small>
+                                </td>
+                                @if (User.IsInRole("Admin"))
+                                {
+                                    <td>
+                                        <small>@(commande.User?.Email ?? "Utilisateur inconnu")</small>
+                                    </td>
+                                }
+                                <td>
+                                    @commande.DateCommande.ToString("dd/MM/yyyy HH:mm")
+                                </td>
+                                <td>
+                                    @commande.Items.Sum(i => i.Quantite) article(s)
+                                </td>
+                                <td class="fw-bold">
+                                    @commande.Total.ToString("C")
+                                </td>
+                                <td>
+                                    @{
+                                        var badgeClass = commande.Statut switch
+                                        {
+                                            StatutCommande.EnAttente => "bg-warning text-dark",
+                                            StatutCommande.Confirmee => "bg-info text-white",
+                                            StatutCommande.Expedition => "bg-primary text-white",
+                                            StatutCommande.Livree => "bg-success text-white",
+                                            StatutCommande.Annulee => "bg-danger text-white",
+                                            _ => "bg-secondary text-white"
+                                        };
+                                    }
+                                    <span class="badge @badgeClass">@commande.StatutTexte</span>
+                                </td>
+                                <td>
+                                    <div class="btn-group" role="group">
+                                        <a asp-page="/CommandeConfirmee" asp-route-id="@commande.CommandeId"
+                                           class="btn btn-sm btn-outline-primary">
+                                            <i class="bi bi-eye"></i> Détails
+                                        </a>
+
+                                        @if (User.IsInRole("Admin"))
+                                        {
+                                            <button type="button" class="btn btn-sm btn-outline-secondary dropdown-toggle dropdown-toggle-split"
+                                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                                <span class="visually-hidden">Options</span>
+                                            </button>
+                                            <ul class="dropdown-menu">
+                                                <li>
+                                                    <form method="post" class="d-inline">
+                                                        <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                        <input type="hidden" name="nouveauStatut" value="Confirmee" />
+                                                        <button type="submit" class="dropdown-item"
+                                                                asp-page-handler="ChangerStatut">
+                                                            <i class="bi bi-check-circle me-2"></i>Confirmer
+                                                        </button>
+                                                    </form>
+                                                </li>
+                                                <li>
+                                                    <form method="post" class="d-inline">
+                                                        <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                        <input type="hidden" name="nouveauStatut" value="Expedition" />
+                                                        <button type="submit" class="dropdown-item"
+                                                                asp-page-handler="ChangerStatut">
+                                                            <i class="bi bi-truck me-2"></i>Expédier
+                                                        </button>
+                                                    </form>
+                                                </li>
+                                                <li>
+                                                    <form method="post" class="d-inline">
+                                                        <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                        <input type="hidden" name="nouveauStatut" value="Livree" />
+                                                        <button type="submit" class="dropdown-item"
+                                                                asp-page-handler="ChangerStatut">
+                                                            <i class="bi bi-box-seam me-2"></i>Livrer
+                                                        </button>
+                                                    </form>
+                                                </li>
+                                                <li>
+                                                    <form method="post" class="d-inline">
+                                                        <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                        <input type="hidden" name="nouveauStatut" value="Annulee" />
+                                                        <button type="submit" class="dropdown-item text-warning"
+                                                                asp-page-handler="ChangerStatut">
+                                                            <i class="bi bi-x-circle me-2"></i>Annuler
+                                                        </button>
+                                                    </form>
+                                                </li>
+                                                <li><hr class="dropdown-divider"></li>
+                                                <li>
+                                                    <form method="post" class="d-inline"
+                                                          onsubmit="return confirm('Supprimer cette commande ? Cette action est irréversible.')">
+                                                        <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                        <button type="submit" class="dropdown-item text-danger"
+                                                                asp-page-handler="Supprimer">
+                                                            <i class="bi bi-trash me-2"></i>Supprimer
+                                                        </button>
+                                                    </form>
+                                                </li>
+                                            </ul>
+                                        }
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Statistiques -->
+            <div class="card-footer">
+                <div class="row text-center">
+                    <div class="col-md-3">
+                        <div class="text-muted small">Total commandes</div>
+                        <div class="h5 mb-0">@Model.Commandes.Count</div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="text-muted small">Articles total</div>
+                        <div class="h5 mb-0">@Model.Commandes.Sum(c => c.Items.Sum(i => i.Quantite))</div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="text-muted small">Chiffre d'affaires</div>
+                        <div class="h5 mb-0 text-success">@Model.Commandes.Sum(c => c.Total).ToString("C")</div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="text-muted small">Moyenne par commande</div>
+                        <div class="h5 mb-0">@((Model.Commandes.Sum(c => c.Total) / (Model.Commandes.Count == 0 ? 1 : Model.Commandes.Count)).ToString("C"))</div>
+                    </div>
+                </div>
+            </div>
+        }
+        else
+        {
+            <div class="card-body text-center py-5">
+                <i class="bi bi-clipboard-x display-1 text-muted"></i>
+                <h4 class="mt-4">Aucune commande trouvée</h4>
+                <p class="text-muted">
+                    @if (!string.IsNullOrEmpty(Model.SearchString))
+                    {
+                        <span>Aucun résultat pour "<strong>@Model.SearchString</strong>"</span>
+                    }
+                    else if (User.IsInRole("Admin"))
+                    {
+                        <span>Aucune commande n'a été passée pour le moment.</span>
+                    }
+                    else
+                    {
+                        <span>Vous n'avez pas encore passé de commande.</span>
+                    }
+                </p>
+                @if (!string.IsNullOrEmpty(Model.SearchString))
+                {
+                    <a asp-page="./Index" class="btn btn-outline-secondary">
+                        <i class="bi bi-x-circle me-2"></i>Effacer les filtres
+                    </a>
+                }
+                else
+                {
+                    <a asp-page="/Products/Index" class="btn btn-primary">
+                        <i class="bi bi-cart-plus me-2"></i>Faire des achats
+                    </a>
+                }
+            </div>
+        }
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        .table th {
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+
+        .badge {
+            font-size: 0.85em;
+            padding: 0.4em 0.8em;
+            font-weight: 500;
+        }
+
+        .dropdown-menu {
+            min-width: 180px;
+        }
+
+        .btn-group .btn {
+            padding: 0.25rem 0.5rem;
+        }
+
+        .table-hover tbody tr:hover {
+            background-color: rgba(0, 123, 255, 0.05);
+        }
+    </style>
+}
