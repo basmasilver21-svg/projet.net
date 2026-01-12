@@ -16,6 +16,64 @@
     ]
   },
   {
+    "ContainingType": "GestionProduits.Controllers.Api.PanierApiController",
+    "Method": "AjouterAuPanier",
+    "RelativePath": "api/PanierApi/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "GestionProduits.Controllers.Api.AjouterPanierRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProduits.Controllers.Api.PanierApiController",
+    "Method": "GetPanierCount",
+    "RelativePath": "api/PanierApi/count",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProduits.Controllers.Api.PanierApiController",
+    "Method": "SupprimerDuPanier",
+    "RelativePath": "api/PanierApi/remove/{productId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GestionProduits.Controllers.Api.PanierApiController",
+    "Method": "ModifierQuantite",
+    "RelativePath": "api/PanierApi/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "GestionProduits.Controllers.Api.ModifierQuantiteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Program\u002B\u003C\u003Ec",
     "Method": "\u003C\u003CMain\u003E$\u003Eb__0_11",
     "RelativePath": "clear-session",

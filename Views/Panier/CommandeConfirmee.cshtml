@@ -1,0 +1,137 @@
+@model Commande
+@{
+    ViewData["Title"] = "Commande confirmée";
+}
+
+<div class="text-center mb-5">
+    <div class="mb-4">
+        <i class="fas fa-check-circle fa-5x text-success"></i>
+    </div>
+    <h1 class="text-success">@ViewData["Title"]</h1>
+    <p class="lead">Merci pour votre commande ! Nous avons bien reçu votre demande.</p>
+</div>
+
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="fas fa-receipt"></i> Détails de votre commande</h5>
+            </div>
+            <div class="card-body">
+                <div class="row mb-3">
+                    <div class="col-sm-6">
+                        <strong>Numéro de commande:</strong><br>
+                        <span class="text-primary">@Model.NumeroCommande</span>
+                    </div>
+                    <div class="col-sm-6">
+                        <strong>Date:</strong><br>
+                        @Model.DateCommande.ToString("dd/MM/yyyy à HH:mm")
+                    </div>
+                </div>
+                
+                <div class="row mb-3">
+                    <div class="col-sm-6">
+                        <strong>Statut:</strong><br>
+                        <span class="badge bg-info">@Model.StatutTexte</span>
+                    </div>
+                    <div class="col-sm-6">
+                        <strong>Total:</strong><br>
+                        <span class="h5 text-primary">@((Model.Total * 1.2m).ToString("C"))</span>
+                    </div>
+                </div>
+                
+                <hr>
+                
+                <h6><i class="fas fa-truck"></i> Adresse de livraison</h6>
+                <address>
+                    <strong>@Model.NomComplet</strong><br>
+                    @Model.Adresse<br>
+                    @Model.CodePostal @Model.Ville<br>
+                    @if (!string.IsNullOrEmpty(Model.Telephone))
+                    {
+                        <span>Tél: @Model.Telephone</span><br>
+                    }
+                    <span>Email: @Model.Email</span>
+                </address>
+                
+                @if (!string.IsNullOrEmpty(Model.Notes))
+                {
+                    <h6><i class="fas fa-sticky-note"></i> Notes</h6>
+                    <p>@Model.Notes</p>
+                }
+                
+                <hr>
+                
+                <h6><i class="fas fa-box"></i> Articles commandés</h6>
+                <div class="table-responsive">
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>Produit</th>
+                                <th class="text-center">Quantité</th>
+                                <th class="text-end">Prix unitaire</th>
+                                <th class="text-end">Sous-total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model.Items != null)
+                            {
+                                @foreach (var item in Model.Items)
+                                {
+                                    <tr>
+                                        <td>
+                                            <strong>@item.Nom</strong>
+                                            @if (item.Product != null)
+                                            {
+                                                <br><small class="text-muted">@item.Product.Categorie</small>
+                                            }
+                                        </td>
+                                        <td class="text-center">@item.Quantite</td>
+                                        <td class="text-end">@item.Prix.ToString("C")</td>
+                                        <td class="text-end">@item.SousTotal.ToString("C")</td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th colspan="3">Sous-total HT:</th>
+                                <th class="text-end">@Model.Total.ToString("C")</th>
+                            </tr>
+                            <tr>
+                                <th colspan="3">TVA (20%):</th>
+                                <th class="text-end">@((Model.Total * 0.2m).ToString("C"))</th>
+                            </tr>
+                            <tr class="table-success">
+                                <th colspan="3">Total TTC:</th>
+                                <th class="text-end">@((Model.Total * 1.2m).ToString("C"))</th>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+        
+        <div class="alert alert-info mt-4">
+            <h6><i class="fas fa-info-circle"></i> Que se passe-t-il maintenant ?</h6>
+            <ul class="mb-0">
+                <li>Vous recevrez un email de confirmation à l'adresse <strong>@Model.Email</strong></li>
+                <li>Votre commande sera préparée dans les plus brefs délais</li>
+                <li>Vous serez contacté pour organiser la livraison</li>
+                <li>Le paiement s'effectuera à la livraison</li>
+            </ul>
+        </div>
+        
+        <div class="text-center mt-4">
+            <a asp-controller="Commandes" asp-action="Details" asp-route-id="@Model.CommandeId" class="btn btn-primary me-2">
+                <i class="fas fa-eye"></i> Voir ma commande
+            </a>
+            <a asp-controller="Products" asp-action="Index" class="btn btn-outline-primary me-2">
+                <i class="fas fa-shopping-bag"></i> Continuer mes achats
+            </a>
+            <a asp-controller="Commandes" asp-action="Index" class="btn btn-outline-secondary">
+                <i class="fas fa-list"></i> Mes commandes
+            </a>
+        </div>
+    </div>
+</div>

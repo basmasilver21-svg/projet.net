@@ -12,12 +12,12 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
-// Configuration Identity - SIMPLIFIÉE
+// Configuration Identity - SIMPLIFIï¿½E
 builder.Services.AddDefaultIdentity<IdentityUser>(options =>
 {
     options.SignIn.RequireConfirmedAccount = false;
 
-    // Options simplifiées pour le développement
+    // Options simplifiï¿½es pour le dï¿½veloppement
     options.Password.RequireDigit = false;
     options.Password.RequiredLength = 3;
     options.Password.RequireNonAlphanumeric = false;
@@ -30,7 +30,7 @@ builder.Services.AddDefaultIdentity<IdentityUser>(options =>
 // Ajouter Razor Pages
 builder.Services.AddRazorPages();
 
-// AJOUT: Services supplémentaires nécessaires
+// AJOUT: Services supplï¿½mentaires nï¿½cessaires
 builder.Services.AddScoped<UserManager<IdentityUser>>();
 builder.Services.AddScoped<SignInManager<IdentityUser>>();
 
@@ -47,7 +47,7 @@ builder.Services.AddControllersWithViews();
 // Ajouter le service d'images
 builder.Services.AddScoped<IImageService, ImageService>();
 
-// AJOUT: Service pour l'accès au HttpContext
+// AJOUT: Service pour l'accï¿½s au HttpContext
 builder.Services.AddHttpContextAccessor();
 
 // AJOUT: Service pour le panier
@@ -85,7 +85,7 @@ if (app.Environment.IsDevelopment())
     app.UseDeveloperExceptionPage();
     app.UseMigrationsEndPoint();
 
-    // AJOUT: Activer le rechargement des fichiers Razor en développement
+    // AJOUT: Activer le rechargement des fichiers Razor en dï¿½veloppement
     app.UseDeveloperExceptionPage();
 }
 else
@@ -99,7 +99,7 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-// AJOUT: Middleware pour la session (doit être avant Authentication et Authorization)
+// AJOUT: Middleware pour la session (doit ï¿½tre avant Authentication et Authorization)
 app.UseSession();
 
 app.UseAuthentication();
@@ -108,8 +108,16 @@ app.UseAuthorization();
 // Configuration des routes
 app.MapRazorPages();
 
-// Route par défaut
-app.MapGet("/", () => Results.Redirect("/Identity/Account/Login"));
+// Routes MVC
+app.MapControllerRoute(
+    name: "default",
+    pattern: "{controller=Home}/{action=Index}/{id?}");
+
+// Routes API
+app.MapControllers();
+
+// Route par dï¿½faut - rediriger vers Home au lieu de Login
+app.MapGet("/", () => Results.Redirect("/Home"));
 
 // Route de test
 app.MapGet("/test", () => "Application fonctionnelle");
@@ -127,7 +135,7 @@ app.MapGet("/test-session", async (HttpContext context) =>
     return $"Session ID: {sessionId}, PanierCount: {panierCount}, Keys: {string.Join(", ", sessionKeys)}";
 });
 
-// Route pour tester la base de données
+// Route pour tester la base de donnï¿½es
 app.MapGet("/test-db", async (ApplicationDbContext context) =>
 {
     try
@@ -136,22 +144,22 @@ app.MapGet("/test-db", async (ApplicationDbContext context) =>
         var produitsCount = await context.Products.CountAsync();
         var usersCount = await context.Users.CountAsync();
 
-        return $"Base de données OK - Commandes: {commandesCount}, Produits: {produitsCount}, Utilisateurs: {usersCount}";
+        return $"Base de donnï¿½es OK - Commandes: {commandesCount}, Produits: {produitsCount}, Utilisateurs: {usersCount}";
     }
     catch (Exception ex)
     {
-        return $"Erreur base de données: {ex.Message}";
+        return $"Erreur base de donnï¿½es: {ex.Message}";
     }
 });
 
-// Route pour vider la session (débogage)
+// Route pour vider la session (dï¿½bogage)
 app.MapGet("/clear-session", (HttpContext context) =>
 {
     context.Session.Clear();
-    return "Session vidée";
+    return "Session vidï¿½e";
 });
 
-// Initialiser les rôles et la base de données
+// Initialiser les rï¿½les et la base de donnï¿½es
 using (var scope = app.Services.CreateScope())
 {
     var services = scope.ServiceProvider;
@@ -164,24 +172,24 @@ using (var scope = app.Services.CreateScope())
         // Appliquer les migrations
         Console.WriteLine("Application des migrations...");
         await context.Database.MigrateAsync();
-        Console.WriteLine(" Migrations appliquées");
+        Console.WriteLine(" Migrations appliquï¿½es");
 
-        // Créer les rôles
-        Console.WriteLine("\nCréation des rôles...");
+        // Crï¿½er les rï¿½les
+        Console.WriteLine("\nCrï¿½ation des rï¿½les...");
         if (!await roleManager.RoleExistsAsync("Admin"))
         {
             await roleManager.CreateAsync(new IdentityRole("Admin"));
-            Console.WriteLine(" Rôle Admin créé");
+            Console.WriteLine(" Rï¿½le Admin crï¿½ï¿½");
         }
 
         if (!await roleManager.RoleExistsAsync("User"))
         {
             await roleManager.CreateAsync(new IdentityRole("User"));
-            Console.WriteLine(" Rôle User créé");
+            Console.WriteLine(" Rï¿½le User crï¿½ï¿½");
         }
 
-        // Créer admin par défaut
-        Console.WriteLine("\nCréation de l'administrateur par défaut...");
+        // Crï¿½er admin par dï¿½faut
+        Console.WriteLine("\nCrï¿½ation de l'administrateur par dï¿½faut...");
         var adminEmail = "admin@example.com";
         var adminPassword = "Admin123!";
         var adminUser = await userManager.FindByEmailAsync(adminEmail);
@@ -199,29 +207,29 @@ using (var scope = app.Services.CreateScope())
             if (result.Succeeded)
             {
                 await userManager.AddToRoleAsync(adminUser, "Admin");
-                Console.WriteLine($" Admin {adminEmail} créé");
+                Console.WriteLine($" Admin {adminEmail} crï¿½ï¿½");
             }
             else
             {
-                Console.WriteLine($" Erreur création admin: {string.Join(", ", result.Errors.Select(e => e.Description))}");
+                Console.WriteLine($" Erreur crï¿½ation admin: {string.Join(", ", result.Errors.Select(e => e.Description))}");
             }
         }
         else
         {
-            // S'assurer que l'admin a le rôle Admin
+            // S'assurer que l'admin a le rï¿½le Admin
             if (!await userManager.IsInRoleAsync(adminUser, "Admin"))
             {
                 await userManager.AddToRoleAsync(adminUser, "Admin");
-                Console.WriteLine($" Rôle Admin ajouté à {adminEmail}");
+                Console.WriteLine($" Rï¿½le Admin ajoutï¿½ ï¿½ {adminEmail}");
             }
             else
             {
-                Console.WriteLine($" Admin {adminEmail} existe déjà");
+                Console.WriteLine($" Admin {adminEmail} existe dï¿½jï¿½");
             }
         }
 
-        // Créer un utilisateur test
-        Console.WriteLine("\nCréation d'un utilisateur test...");
+        // Crï¿½er un utilisateur test
+        Console.WriteLine("\nCrï¿½ation d'un utilisateur test...");
         var testEmail = "user@example.com";
         var testPassword = "User123!";
         var testUser = await userManager.FindByEmailAsync(testEmail);
@@ -239,16 +247,16 @@ using (var scope = app.Services.CreateScope())
             if (result.Succeeded)
             {
                 await userManager.AddToRoleAsync(testUser, "User");
-                Console.WriteLine($" Utilisateur {testEmail} créé");
+                Console.WriteLine($" Utilisateur {testEmail} crï¿½ï¿½");
             }
             else
             {
-                Console.WriteLine($" Erreur création utilisateur: {string.Join(", ", result.Errors.Select(e => e.Description))}");
+                Console.WriteLine($" Erreur crï¿½ation utilisateur: {string.Join(", ", result.Errors.Select(e => e.Description))}");
             }
         }
 
-        // Vérifier la structure de la base de données
-        Console.WriteLine("\nVérification de la structure de la base de données...");
+        // Vï¿½rifier la structure de la base de donnï¿½es
+        Console.WriteLine("\nVï¿½rification de la structure de la base de donnï¿½es...");
         try
         {
             var tables = new List<string>
@@ -274,29 +282,29 @@ using (var scope = app.Services.CreateScope())
         }
         catch (Exception ex)
         {
-            Console.WriteLine($" Erreur vérification tables: {ex.Message}");
+            Console.WriteLine($" Erreur vï¿½rification tables: {ex.Message}");
         }
 
         // Afficher tous les utilisateurs
-        Console.WriteLine("\n Utilisateurs enregistrés:");
+        Console.WriteLine("\n Utilisateurs enregistrï¿½s:");
         var allUsers = await userManager.Users.ToListAsync();
         foreach (var user in allUsers)
         {
             var roles = await userManager.GetRolesAsync(user);
-            Console.WriteLine($"  • {user.Email} : [{string.Join(", ", roles)}]");
+            Console.WriteLine($"  ï¿½ {user.Email} : [{string.Join(", ", roles)}]");
         }
 
-        // Statistiques de la base de données
-        Console.WriteLine("\n Statistiques de la base de données:");
+        // Statistiques de la base de donnï¿½es
+        Console.WriteLine("\n Statistiques de la base de donnï¿½es:");
         var produitsCount = await context.Products.CountAsync();
         var commandesCount = await context.Commandes.CountAsync();
         var fournisseursCount = await context.Fournisseurs.CountAsync();
 
-        Console.WriteLine($"  • Produits: {produitsCount}");
-        Console.WriteLine($"  • Commandes: {commandesCount}");
-        Console.WriteLine($"  • Fournisseurs: {fournisseursCount}");
+        Console.WriteLine($"  ï¿½ Produits: {produitsCount}");
+        Console.WriteLine($"  ï¿½ Commandes: {commandesCount}");
+        Console.WriteLine($"  ï¿½ Fournisseurs: {fournisseursCount}");
 
-        Console.WriteLine("\n Initialisation terminée avec succès!");
+        Console.WriteLine("\n Initialisation terminï¿½e avec succï¿½s!");
     }
     catch (Exception ex)
     {
@@ -310,14 +318,14 @@ using (var scope = app.Services.CreateScope())
 
         Console.WriteLine($"\n   StackTrace: {ex.StackTrace}");
 
-        // Afficher plus de détails pour le débogage
-        Console.WriteLine("\n Conseils de débogage:");
-        Console.WriteLine("   1. Vérifiez la chaîne de connexion dans appsettings.json");
-        Console.WriteLine("   2. Assurez-vous que SQL Server est en cours d'exécution");
-        Console.WriteLine("   3. Vérifiez les migrations en exécutant: dotnet ef database update");
-        Console.WriteLine("   4. Vérifiez les logs d'erreur pour plus de détails");
+        // Afficher plus de dï¿½tails pour le dï¿½bogage
+        Console.WriteLine("\n Conseils de dï¿½bogage:");
+        Console.WriteLine("   1. Vï¿½rifiez la chaï¿½ne de connexion dans appsettings.json");
+        Console.WriteLine("   2. Assurez-vous que SQL Server est en cours d'exï¿½cution");
+        Console.WriteLine("   3. Vï¿½rifiez les migrations en exï¿½cutant: dotnet ef database update");
+        Console.WriteLine("   4. Vï¿½rifiez les logs d'erreur pour plus de dï¿½tails");
     }
 }
 
-Console.WriteLine("\n Démarrage de l'application...");
+Console.WriteLine("\n Dï¿½marrage de l'application...");
 app.Run();

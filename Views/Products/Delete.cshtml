@@ -1,0 +1,60 @@
+@model Product
+@{
+    ViewData["Title"] = "Supprimer - " + Model.Nom;
+}
+
+<h1 class="text-danger"><i class="fas fa-trash"></i> @ViewData["Title"]</h1>
+
+<div class="alert alert-warning">
+    <i class="fas fa-exclamation-triangle"></i>
+    <strong>Attention !</strong> Cette action est irréversible. Le produit sera définitivement supprimé.
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <img src="@Model.ImageUrl" class="img-fluid rounded" alt="@Model.Nom" style="max-height: 300px; width: 100%; object-fit: cover;">
+    </div>
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-4">Nom:</dt>
+            <dd class="col-sm-8">@Model.Nom</dd>
+            
+            <dt class="col-sm-4">Description:</dt>
+            <dd class="col-sm-8">@Model.Description</dd>
+            
+            <dt class="col-sm-4">Prix:</dt>
+            <dd class="col-sm-8">@Model.Prix.ToString("C")</dd>
+            
+            <dt class="col-sm-4">Quantité:</dt>
+            <dd class="col-sm-8">@Model.Quantite</dd>
+            
+            <dt class="col-sm-4">Catégorie:</dt>
+            <dd class="col-sm-8">@Model.Categorie</dd>
+            
+            @if (Model.Fournisseur != null)
+            {
+                <dt class="col-sm-4">Fournisseur:</dt>
+                <dd class="col-sm-8">@Model.Fournisseur.Nom</dd>
+            }
+            
+            <dt class="col-sm-4">Date d'ajout:</dt>
+            <dd class="col-sm-8">@Model.DateAjout.ToString("dd/MM/yyyy")</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="mt-4">
+    <form asp-action="Delete" method="post" class="d-inline">
+        <input type="hidden" asp-for="ProductId" />
+        <button type="submit" class="btn btn-danger" 
+                onclick="return confirm('Êtes-vous absolument sûr de vouloir supprimer ce produit ?')">
+            <i class="fas fa-trash"></i> Confirmer la suppression
+        </button>
+    </form>
+    <a asp-action="Details" asp-route-id="@Model.ProductId" class="btn btn-secondary">
+        <i class="fas fa-eye"></i> Voir le produit
+    </a>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="fas fa-arrow-left"></i> Retour à la liste
+    </a>
+</div>

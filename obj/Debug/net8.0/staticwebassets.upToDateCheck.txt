@@ -1,5 +1,7 @@
+wwwroot\css\custom.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\js\panier.js
 wwwroot\js\products.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -63,5 +65,13 @@ wwwroot\uploads\image\background.jpg
 wwwroot\uploads\products\074e117e-e1d2-4a81-9794-469e8085a7fe_papier.jpg
 wwwroot\uploads\products\0cde3782-8365-4ea5-89a4-09bef5bb85d3_imagenet.jpg
 wwwroot\uploads\products\2fafb5a4-237c-45a6-b68a-d3feb436ca53_clavier.jpg
+wwwroot\uploads\products\4795b0d5-2223-4bf2-91b4-718f3eec67aa_e26c4c4adcb21d9892edb0641ada5e88.jpg
+wwwroot\uploads\products\5b3d6c4d-5b08-4168-a26c-849aeefe677a_e5f48379fb8e4753b94b894ee4cb678d.jpg
 wwwroot\uploads\products\909cdd47-b4cb-4bc7-9c74-323bd0ad5af4_chaise_bureau.jpg
+wwwroot\uploads\products\a80f5896-f697-4543-a247-10e6f4dbeb07_945bb8b3c95a6c82ef46cd5333a41c44.jpg
+wwwroot\uploads\products\ab7ed7ec-0e26-450a-9561-4210aa3243de_d8e69f9b36b7a2cf0a3add6d0d83498a.jpg
+wwwroot\uploads\products\b9ce8083-73be-4b8f-a67f-4acc07657f59_79180635b69ba92bae79c64298eaed6e.jpg
+wwwroot\uploads\products\c6dbf2a3-4aa3-4177-bc48-c3b8d4c796d2_d21c11bcaf8c558830df3406104acf7a.jpg
 wwwroot\uploads\products\ec1cf23a-915b-46e1-861b-7ee16a5af585_souriee.jpg
+wwwroot\uploads\products\fa105a03-77a1-4340-922f-f1740e21b09a_84d970f0d6a99381df14900f2bd3a694.jpg
+wwwroot\uploads\products\fb4b098f-acfe-4566-9592-166f068377b2_0e393e22284e7230ae3e11f573955a74.jpg

@@ -1,0 +1,122 @@
+@model Product
+@{
+    ViewData["Title"] = "Modifier - " + Model.Nom;
+}
+
+<h1><i class="fas fa-edit"></i> @ViewData["Title"]</h1>
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Edit" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="ProductId" />
+            <input type="hidden" asp-for="ImageFileName" />
+            <input type="hidden" asp-for="DateAjout" />
+            
+            <div class="mb-3">
+                <label asp-for="Nom" class="form-label"></label>
+                <input asp-for="Nom" class="form-control" />
+                <span asp-validation-for="Nom" class="text-danger"></span>
+            </div>
+            
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label"></label>
+                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="Prix" class="form-label"></label>
+                        <input asp-for="Prix" class="form-control" type="number" step="0.01" />
+                        <span asp-validation-for="Prix" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="Quantite" class="form-label"></label>
+                        <input asp-for="Quantite" class="form-control" type="number" />
+                        <span asp-validation-for="Quantite" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="Categorie" class="form-label"></label>
+                        <input asp-for="Categorie" class="form-control" list="categories" />
+                        <datalist id="categories">
+                            @if (ViewBag.Categories != null)
+                            {
+                                @foreach (string cat in ViewBag.Categories)
+                                {
+                                    <option value="@cat"></option>
+                                }
+                            }
+                        </datalist>
+                        <span asp-validation-for="Categorie" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="FournisseurId" class="form-label"></label>
+                        <select asp-for="FournisseurId" class="form-select">
+                            <option value="">Sélectionner un fournisseur</option>
+                            @if (ViewBag.Fournisseurs != null)
+                            {
+                                @foreach (var fournisseur in (List<Fournisseur>)ViewBag.Fournisseurs)
+                                {
+                                    <option value="@fournisseur.FournisseurId">@fournisseur.Nom</option>
+                                }
+                            }
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-3">
+                <label class="form-label">Image actuelle</label>
+                <div class="mb-2">
+                    <img src="@Model.ImageUrl" alt="@Model.Nom" class="img-thumbnail" style="max-height: 150px;">
+                </div>
+                <label asp-for="ImageFile" class="form-label">Nouvelle image (optionnel)</label>
+                <input asp-for="ImageFile" class="form-control" type="file" accept="image/*" />
+                <span asp-validation-for="ImageFile" class="text-danger"></span>
+                <div class="form-text">Formats acceptés: JPG, PNG, GIF (max 5MB). Laissez vide pour conserver l'image actuelle.</div>
+            </div>
+            
+            <div class="mb-3">
+                <button type="submit" class="btn btn-success">
+                    <i class="fas fa-save"></i> Enregistrer
+                </button>
+                <a asp-action="Details" asp-route-id="@Model.ProductId" class="btn btn-secondary">
+                    <i class="fas fa-eye"></i> Voir le produit
+                </a>
+                <a asp-action="Index" class="btn btn-outline-secondary">
+                    <i class="fas fa-arrow-left"></i> Retour à la liste
+                </a>
+            </div>
+        </form>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h6><i class="fas fa-info-circle"></i> Informations</h6>
+            </div>
+            <div class="card-body">
+                <p><strong>Créé le:</strong> @Model.DateAjout.ToString("dd/MM/yyyy")</p>
+                <p><strong>ID:</strong> @Model.ProductId</p>
+                @if (Model.Fournisseur != null)
+                {
+                    <p><strong>Fournisseur actuel:</strong> @Model.Fournisseur.Nom</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

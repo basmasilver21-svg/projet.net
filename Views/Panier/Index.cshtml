@@ -1,0 +1,154 @@
+@model IEnumerable<(GestionProduits.Models.PanierItem Item, GestionProduits.Models.Product? Product)>
+@{
+    ViewData["Title"] = "Mon Panier";
+    decimal total = Model?.Sum(item => item.Item.Prix * item.Item.Quantite) ?? 0;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1><i class="fas fa-shopping-cart"></i> @ViewData["Title"]</h1>
+    @if (Model != null && Model.Any())
+    {
+        <form asp-action="ViderPanier" method="post" class="d-inline">
+            <button type="submit" class="btn btn-outline-danger" 
+                    onclick="return confirm('Êtes-vous sûr de vouloir vider votre panier ?')">
+                <i class="fas fa-trash"></i> Vider le panier
+            </button>
+        </form>
+    }
+</div>
+
+@if (Model != null && Model.Any())
+{
+    <div class="row">
+        <div class="col-md-8">
+            @foreach (var item in Model)
+            {
+                <div class="card mb-3">
+                    <div class="row g-0">
+                        <div class="col-md-3">
+                            <img src="@item.Item.ImageUrl" class="img-fluid rounded-start h-100" 
+                                 alt="@item.Item.Nom" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-9">
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h5 class="card-title">@item.Item.Nom</h5>
+                                        @if (item.Product != null)
+                                        {
+                                            <p class="card-text">@item.Product.Description</p>
+                                            <p class="card-text">
+                                                <small class="text-muted">
+                                                    <i class="fas fa-tag"></i> @item.Product.Categorie
+                                                </small>
+                                            </p>
+                                        }
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="text-end">
+                                            <p class="h5 text-primary">@item.Item.Prix.ToString("C")</p>
+                                            
+                                            <form asp-action="ModifierQuantite" method="post" class="d-inline-block mb-2">
+                                                <input type="hidden" name="productId" value="@item.Item.ProductId" />
+                                                <div class="input-group input-group-sm" style="width: 120px;">
+                                                    <button type="button" class="btn btn-outline-secondary" 
+                                                            onclick="changeQuantity(@item.Item.ProductId, -1)">-</button>
+                                                    <input type="number" name="quantite" value="@item.Item.Quantite" 
+                                                           min="1" max="@(item.Product?.Quantite ?? 999)" 
+                                                           class="form-control text-center" 
+                                                           id="qty-@item.Item.ProductId"
+                                                           onchange="updateQuantity(@item.Item.ProductId)">
+                                                    <button type="button" class="btn btn-outline-secondary" 
+                                                            onclick="changeQuantity(@item.Item.ProductId, 1)">+</button>
+                                                </div>
+                                            </form>
+                                            
+                                            <div class="mb-2">
+                                                <strong>Sous-total: @item.Item.Total.ToString("C")</strong>
+                                            </div>
+                                            
+                                            <form asp-action="SupprimerDuPanier" method="post" class="d-inline">
+                                                <input type="hidden" name="productId" value="@item.Item.ProductId" />
+                                                <button type="submit" class="btn btn-danger btn-sm">
+                                                    <i class="fas fa-trash"></i> Supprimer
+                                                </button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5><i class="fas fa-calculator"></i> Récapitulatif</h5>
+                </div>
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Sous-total:</span>
+                        <span>@total.ToString("C")</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>TVA (20%):</span>
+                        <span>@((total * 0.2m).ToString("C"))</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between mb-3">
+                        <strong>Total TTC:</strong>
+                        <strong class="text-primary">@((total * 1.2m).ToString("C"))</strong>
+                    </div>
+                    
+                    <div class="d-grid">
+                        <a asp-action="Checkout" class="btn btn-success btn-lg">
+                            <i class="fas fa-credit-card"></i> Passer commande
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-3">
+                <a asp-controller="Products" asp-action="Index" class="btn btn-outline-primary w-100">
+                    <i class="fas fa-shopping-bag"></i> Continuer mes achats
+                </a>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="text-center">
+        <div class="mb-4">
+            <i class="fas fa-shopping-cart fa-5x text-muted"></i>
+        </div>
+        <h3>Votre panier est vide</h3>
+        <p class="lead text-muted">Découvrez nos produits et ajoutez-les à votre panier.</p>
+        <a asp-controller="Products" asp-action="Index" class="btn btn-primary btn-lg">
+            <i class="fas fa-shopping-bag"></i> Voir nos produits
+        </a>
+    </div>
+}
+
+@section Scripts {
+    <script>
+        function changeQuantity(productId, change) {
+            const input = document.getElementById('qty-' + productId);
+            const currentValue = parseInt(input.value);
+            const newValue = currentValue + change;
+            
+            if (newValue >= 1 && newValue <= parseInt(input.max)) {
+                input.value = newValue;
+                updateQuantity(productId);
+            }
+        }
+        
+        function updateQuantity(productId) {
+            const form = document.querySelector(`form[action*="ModifierQuantite"] input[value="${productId}"]`).closest('form');
+            form.submit();
+        }
+    </script>
+}

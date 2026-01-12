@@ -1,0 +1,134 @@
+@model Commande
+@{
+    ViewData["Title"] = "Finaliser la commande";
+}
+
+<h1><i class="fas fa-credit-card"></i> @ViewData["Title"]</h1>
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Checkout" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5><i class="fas fa-user"></i> Informations de livraison</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="NomComplet" class="form-label"></label>
+                                <input asp-for="NomComplet" class="form-control" />
+                                <span asp-validation-for="NomComplet" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Email" class="form-label"></label>
+                                <input asp-for="Email" class="form-control" type="email" />
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label asp-for="Adresse" class="form-label"></label>
+                        <input asp-for="Adresse" class="form-control" />
+                        <span asp-validation-for="Adresse" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="Ville" class="form-label"></label>
+                                <input asp-for="Ville" class="form-control" />
+                                <span asp-validation-for="Ville" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label asp-for="CodePostal" class="form-label"></label>
+                                <input asp-for="CodePostal" class="form-control" />
+                                <span asp-validation-for="CodePostal" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label asp-for="Telephone" class="form-label"></label>
+                        <input asp-for="Telephone" class="form-control" type="tel" />
+                        <span asp-validation-for="Telephone" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label asp-for="Notes" class="form-label"></label>
+                        <textarea asp-for="Notes" class="form-control" rows="3" placeholder="Instructions de livraison, commentaires..."></textarea>
+                        <span asp-validation-for="Notes" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5><i class="fas fa-credit-card"></i> Mode de paiement</h5>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle"></i>
+                        <strong>Paiement à la livraison</strong><br>
+                        Vous pourrez régler votre commande en espèces ou par carte bancaire lors de la livraison.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-success btn-lg">
+                    <i class="fas fa-check"></i> Confirmer la commande
+                </button>
+                <a asp-action="Index" class="btn btn-outline-secondary">
+                    <i class="fas fa-arrow-left"></i> Retour au panier
+                </a>
+            </div>
+        </form>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-calculator"></i> Récapitulatif de commande</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Sous-total:</span>
+                    <span>@Model.Total.ToString("C")</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>TVA (20%):</span>
+                    <span>@((Model.Total * 0.2m).ToString("C"))</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Livraison:</span>
+                    <span class="text-success">Gratuite</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-3">
+                    <strong>Total TTC:</strong>
+                    <strong class="text-primary h5">@((Model.Total * 1.2m).ToString("C"))</strong>
+                </div>
+                
+                <div class="alert alert-success">
+                    <small>
+                        <i class="fas fa-truck"></i> Livraison gratuite<br>
+                        <i class="fas fa-shield-alt"></i> Paiement sécurisé<br>
+                        <i class="fas fa-undo"></i> Retour sous 14 jours
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

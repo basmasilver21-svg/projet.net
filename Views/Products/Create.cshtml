@@ -1,0 +1,97 @@
+@model Product
+@{
+    ViewData["Title"] = "Créer un produit";
+}
+
+<h1><i class="fas fa-plus"></i> @ViewData["Title"]</h1>
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Create" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <div class="mb-3">
+                <label asp-for="Nom" class="form-label"></label>
+                <input asp-for="Nom" class="form-control" />
+                <span asp-validation-for="Nom" class="text-danger"></span>
+            </div>
+            
+            <div class="mb-3">
+                <label asp-for="Description" class="form-label"></label>
+                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="Prix" class="form-label"></label>
+                        <input asp-for="Prix" class="form-control" type="number" step="0.01" />
+                        <span asp-validation-for="Prix" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="Quantite" class="form-label"></label>
+                        <input asp-for="Quantite" class="form-control" type="number" />
+                        <span asp-validation-for="Quantite" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="Categorie" class="form-label"></label>
+                        <input asp-for="Categorie" class="form-control" list="categories" />
+                        <datalist id="categories">
+                            @if (ViewBag.Categories != null)
+                            {
+                                @foreach (string cat in ViewBag.Categories)
+                                {
+                                    <option value="@cat"></option>
+                                }
+                            }
+                        </datalist>
+                        <span asp-validation-for="Categorie" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label asp-for="FournisseurId" class="form-label"></label>
+                        <select asp-for="FournisseurId" class="form-select">
+                            <option value="">Sélectionner un fournisseur</option>
+                            @if (ViewBag.Fournisseurs != null)
+                            {
+                                @foreach (var fournisseur in (List<Fournisseur>)ViewBag.Fournisseurs)
+                                {
+                                    <option value="@fournisseur.FournisseurId">@fournisseur.Nom</option>
+                                }
+                            }
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-3">
+                <label asp-for="ImageFile" class="form-label"></label>
+                <input asp-for="ImageFile" class="form-control" type="file" accept="image/*" />
+                <span asp-validation-for="ImageFile" class="text-danger"></span>
+                <div class="form-text">Formats acceptés: JPG, PNG, GIF (max 5MB)</div>
+            </div>
+            
+            <div class="mb-3">
+                <button type="submit" class="btn btn-success">
+                    <i class="fas fa-save"></i> Créer
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Retour
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

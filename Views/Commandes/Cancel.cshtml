@@ -1,0 +1,118 @@
+@model Commande
+@{
+    ViewData["Title"] = "Annuler la commande";
+}
+
+<h1 class="text-warning"><i class="fas fa-exclamation-triangle"></i> @ViewData["Title"]</h1>
+
+<div class="alert alert-warning">
+    <i class="fas fa-info-circle"></i>
+    <strong>Attention !</strong> Vous êtes sur le point d'annuler votre commande. Cette action est irréversible.
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-receipt"></i> Détails de la commande à annuler</h5>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-4">Numéro de commande:</dt>
+                    <dd class="col-sm-8">@Model.NumeroCommande</dd>
+                    
+                    <dt class="col-sm-4">Date:</dt>
+                    <dd class="col-sm-8">@Model.DateCommande.ToString("dd/MM/yyyy à HH:mm")</dd>
+                    
+                    <dt class="col-sm-4">Statut actuel:</dt>
+                    <dd class="col-sm-8">
+                        <span class="badge @(Model.Statut switch {
+                            StatutCommande.EnAttente => "bg-warning",
+                            StatutCommande.Confirmee => "bg-info",
+                            _ => "bg-secondary"
+                        })">
+                            @Model.StatutTexte
+                        </span>
+                    </dd>
+                    
+                    <dt class="col-sm-4">Total:</dt>
+                    <dd class="col-sm-8"><strong class="text-primary">@((Model.Total * 1.2m).ToString("C"))</strong></dd>
+                    
+                    <dt class="col-sm-4">Adresse de livraison:</dt>
+                    <dd class="col-sm-8">
+                        @Model.NomComplet<br>
+                        @Model.Adresse<br>
+                        @Model.CodePostal @Model.Ville
+                    </dd>
+                </dl>
+                
+                @if (Model.Items != null && Model.Items.Any())
+                {
+                    <h6 class="mt-4"><i class="fas fa-box"></i> Articles dans cette commande</h6>
+                    <div class="table-responsive">
+                        <table class="table table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Produit</th>
+                                    <th class="text-center">Quantité</th>
+                                    <th class="text-end">Prix</th>
+                                    <th class="text-end">Sous-total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.Items)
+                                {
+                                    <tr>
+                                        <td>@item.Nom</td>
+                                        <td class="text-center">@item.Quantite</td>
+                                        <td class="text-end">@item.Prix.ToString("C")</td>
+                                        <td class="text-end">@item.SousTotal.ToString("C")</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header bg-warning text-dark">
+                <h6><i class="fas fa-exclamation-triangle"></i> Conditions d'annulation</h6>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success"></i> Aucun frais d'annulation</li>
+                    <li><i class="fas fa-check text-success"></i> Remboursement intégral si paiement effectué</li>
+                    <li><i class="fas fa-info-circle text-info"></i> Les articles retournent en stock</li>
+                    <li><i class="fas fa-envelope text-primary"></i> Confirmation par email</li>
+                </ul>
+                
+                <div class="alert alert-info">
+                    <small>
+                        <i class="fas fa-clock"></i>
+                        Une fois annulée, vous ne pourrez plus modifier cette commande.
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4">
+    <form asp-action="Cancel" method="post" class="d-inline">
+        <input type="hidden" asp-for="CommandeId" />
+        <button type="submit" class="btn btn-danger" 
+                onclick="return confirm('Êtes-vous absolument sûr de vouloir annuler cette commande ?')">
+            <i class="fas fa-times"></i> Confirmer l'annulation
+        </button>
+    </form>
+    <a asp-action="Details" asp-route-id="@Model.CommandeId" class="btn btn-secondary">
+        <i class="fas fa-eye"></i> Voir la commande
+    </a>
+    <a asp-action="Index" class="btn btn-outline-secondary">
+        <i class="fas fa-arrow-left"></i> Mes commandes
+    </a>
+</div>

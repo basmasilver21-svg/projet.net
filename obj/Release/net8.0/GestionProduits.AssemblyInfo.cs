@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionProduits")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f20e318d916a23e053efcd3be8994e18a00eb552")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionProduits")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionProduits")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

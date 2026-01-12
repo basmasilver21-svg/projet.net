@@ -43,7 +43,7 @@ namespace GestionProduits.Data
                 .Property(c => c.Total)
                 .HasColumnType("decimal(18,2)");
 
-            // ✅ AJOUTEZ CETTE CONFIGURATION POUR STATUT
+            //  AJOUTEZ CETTE CONFIGURATION POUR STATUT
             builder.Entity<Commande>()
                 .Property(c => c.Statut)
                 .HasConversion<int>();  // Convertir l'enum en int

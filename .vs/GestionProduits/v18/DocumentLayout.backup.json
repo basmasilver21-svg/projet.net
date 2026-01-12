@@ -1,0 +1,1381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\commandes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\models\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\models\\panieritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\panieritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\controllers\\api\\panierapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:controllers\\api\\panierapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\commandes\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\commandes\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\services\\roleinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\roleinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\readme_structure_mvc.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:readme_structure_mvc.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\documentation_base_donnees.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:documentation_base_donnees.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\admin\\fixroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\admin\\fixroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\admin\\fixroles.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\admin\\fixroles.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\panier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\panier\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\commandes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\commandes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\fournisseurs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\fournisseurs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\fournisseurs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\fournisseurs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\fournisseurs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\fournisseurs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\commandes\\cancel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\commandes\\cancel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\fournisseurs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\fournisseurs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\views\\fournisseurs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\fournisseurs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\controllers\\paniercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:controllers\\paniercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\fournisseurs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\fournisseurs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\data\\migrations\\20251213131119_fixcommandeitemrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251213131119_fixcommandeitemrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\checkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\checkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\services\\panierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\panierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\commandeconfirmee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandeconfirmee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\panier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\panier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\panier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\panier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\commandeconfirmee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandeconfirmee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\data\\migrations\\20251209184659_updatecommanderelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251209184659_updatecommanderelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\data\\migrations\\20251208163705_addcommandetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251208163705_addcommandetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\ajouteraupanier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\ajouteraupanier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\ajouteraupanier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\ajouteraupanier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\data\\migrations\\20251207194734_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251207194734_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\hp\\desktop\\gestionproduitscopie\\data\\migrations\\20251209190108_updatedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251209190108_updatedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\basma\\GestionProduits3\\ViewModels\\ProductViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\basma\\GestionProduits3\\ViewModels\\PanierItemViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\basma\\GestionProduits3\\ViewModels\\CommandeViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\basma\\GestionProduits3\\ViewModels\\BaseViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 271,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAoAAAAAAIDIHYQpwHEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAYwLoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Commandes\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Commandes\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Commandes\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Commandes\\Index.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Panier.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Panier.cs",
+              "RelativeDocumentMoniker": "Models\\Panier.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Panier.cs",
+              "RelativeToolTip": "Models\\Panier.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Commande.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Commande.cs",
+              "RelativeDocumentMoniker": "Models\\Commande.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Commande.cs",
+              "RelativeToolTip": "Models\\Commande.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAIwGUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Fournisseur.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Fournisseur.cs",
+              "RelativeDocumentMoniker": "Models\\Fournisseur.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Fournisseur.cs",
+              "RelativeToolTip": "Models\\Fournisseur.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Categorie.cs",
+              "RelativeDocumentMoniker": "Models\\Categorie.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Categorie.cs",
+              "RelativeToolTip": "Models\\Categorie.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PanierItem.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\PanierItem.cs",
+              "RelativeDocumentMoniker": "Models\\PanierItem.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\PanierItem.cs",
+              "RelativeToolTip": "Models\\PanierItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAqwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PanierApiController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Controllers\\Api\\PanierApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\PanierApiController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Controllers\\Api\\PanierApiController.cs",
+              "RelativeToolTip": "Controllers\\Api\\PanierApiController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwBsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Admin.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Admin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Commandes\\Admin.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Admin.cshtml",
+              "RelativeToolTip": "Views\\Commandes\\Admin.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoleInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Services\\RoleInitializer.cs",
+              "RelativeDocumentMoniker": "Services\\RoleInitializer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Services\\RoleInitializer.cs",
+              "RelativeToolTip": "Services\\RoleInitializer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T18:39:03.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README_Structure_MVC.md",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\README_Structure_MVC.md",
+              "RelativeDocumentMoniker": "README_Structure_MVC.md",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\README_Structure_MVC.md",
+              "RelativeToolTip": "README_Structure_MVC.md",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-03T14:08:29.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Documentation_Base_Donnees.md",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Documentation_Base_Donnees.md",
+              "RelativeDocumentMoniker": "Documentation_Base_Donnees.md",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Documentation_Base_Donnees.md",
+              "RelativeToolTip": "Documentation_Base_Donnees.md",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-03T14:07:44.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T14:19:42.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FixRoles.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Admin\\FixRoles.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\FixRoles.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Admin\\FixRoles.cshtml",
+              "RelativeToolTip": "Pages\\Admin\\FixRoles.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T12:32:13.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "E:\\basma\\GestionProduits3\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "E:\\basma\\GestionProduits3\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:32:02.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Commandes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Commandes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Commandes\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Commandes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAKYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FixRoles.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Admin\\FixRoles.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\FixRoles.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Admin\\FixRoles.cshtml.cs",
+              "RelativeToolTip": "Pages\\Admin\\FixRoles.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:32:17.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "PanierItemViewModel.cs",
+              "DocumentMoniker": "E:\\basma\\GestionProduits3\\ViewModels\\PanierItemViewModel.cs",
+              "ToolTip": "E:\\basma\\GestionProduits3\\ViewModels\\PanierItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:31:58.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "CommandeViewModel.cs",
+              "DocumentMoniker": "E:\\basma\\GestionProduits3\\ViewModels\\CommandeViewModel.cs",
+              "ToolTip": "E:\\basma\\GestionProduits3\\ViewModels\\CommandeViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:31:43.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "E:\\basma\\GestionProduits3\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "E:\\basma\\GestionProduits3\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:31:41.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Panier\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Panier\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Panier\\Index.cshtml",
+              "RelativeToolTip": "Views\\Panier\\Index.cshtml",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAGQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAqwEQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Commandes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Details.cshtml",
+              "RelativeToolTip": "Views\\Commandes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAI4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Fournisseurs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Index.cshtml",
+              "RelativeToolTip": "Views\\Fournisseurs\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwCUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAAAOkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Fournisseurs\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Fournisseurs\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Fournisseurs\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Details.cshtml",
+              "RelativeToolTip": "Views\\Fournisseurs\\Details.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAADcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Fournisseurs\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Fournisseurs\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Fournisseurs\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Fournisseurs\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Commandes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Index.cshtml",
+              "RelativeToolTip": "Views\\Commandes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Cancel.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Cancel.cshtml",
+              "RelativeDocumentMoniker": "Views\\Commandes\\Cancel.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Commandes\\Cancel.cshtml",
+              "RelativeToolTip": "Views\\Commandes\\Cancel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Fournisseurs\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Fournisseurs\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Fournisseurs\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Views\\Fournisseurs\\Create.cshtml",
+              "RelativeToolTip": "Views\\Fournisseurs\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAADwvxoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PanierController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Controllers\\PanierController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PanierController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Controllers\\PanierController.cs",
+              "RelativeToolTip": "Controllers\\PanierController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswJMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251213131119_FixCommandeItemRelations.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Checkout.cshtml",
+              "RelativeToolTip": "Pages\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PanierService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Services\\PanierService.cs",
+              "RelativeDocumentMoniker": "Services\\PanierService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Services\\PanierService.cs",
+              "RelativeToolTip": "Services\\PanierService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwGsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Checkout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Checkout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Checkout.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Checkout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Checkout.cshtml.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAcwOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CommandeConfirmee.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\CommandeConfirmee.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CommandeConfirmee.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\CommandeConfirmee.cshtml.cs",
+              "RelativeToolTip": "Pages\\CommandeConfirmee.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Panier.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Panier.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Panier.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Panier.cshtml.cs",
+              "RelativeToolTip": "Pages\\Panier.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Panier.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Panier.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Panier.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Panier.cshtml",
+              "RelativeToolTip": "Pages\\Panier.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAswNEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAA8CAAAAAAAAAAAiwCgCAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-02T18:30:46.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "products.js",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\js\\products.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\products.js",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\js\\products.js",
+              "RelativeToolTip": "wwwroot\\js\\products.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-02T18:30:46.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAB0CAAAAAAAAAADwv7cCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-02T18:30:46.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "serviceDependencies.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Properties\\serviceDependencies.json",
+              "RelativeDocumentMoniker": "Properties\\serviceDependencies.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Properties\\serviceDependencies.json",
+              "RelativeToolTip": "Properties\\serviceDependencies.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T18:30:46.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-02T18:30:46.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAIQTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-02T18:30:46.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-02T18:30:46.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "bootstrap-reboot.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-02T18:30:46.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-02T18:30:46.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Services\\ImageService.cs",
+              "RelativeDocumentMoniker": "Services\\ImageService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Services\\ImageService.cs",
+              "RelativeToolTip": "Services\\ImageService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CommandeConfirmee.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\CommandeConfirmee.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CommandeConfirmee.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\CommandeConfirmee.cshtml",
+              "RelativeToolTip": "Pages\\CommandeConfirmee.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAE4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "IPanierService.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "RelativeToolTip": "..\\..\\..\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:53:02.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Products\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Products\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "20251209184659_UpdateCommandeRelations.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "20251209190108_UpdateDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251209190108_UpdateDatabase.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251209190108_UpdateDatabase.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251209190108_UpdateDatabase.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251209190108_UpdateDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20251208163705_AddCommandeTables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251208163705_AddCommandeTables.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251208163705_AddCommandeTables.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251208163705_AddCommandeTables.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251208163705_AddCommandeTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Products\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Products\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAABAAAAAAAAAAAAwBUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AjouterAuPanier.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\AjouterAuPanier.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Products\\AjouterAuPanier.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\AjouterAuPanier.cshtml",
+              "RelativeToolTip": "Pages\\Products\\AjouterAuPanier.cshtml",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAQwLoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "AjouterAuPanier.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\AjouterAuPanier.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Products\\AjouterAuPanier.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\AjouterAuPanier.cshtml.cs",
+              "RelativeToolTip": "Pages\\Products\\AjouterAuPanier.cshtml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ProductsTests.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
+              "RelativeToolTip": "..\\..\\..\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:57:23.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAkwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Products\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Products\\Edit.cshtml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv0gAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Products\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Products\\Details.cshtml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Products\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Products\\Create.cshtml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvysAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Products\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv0MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Products\\Details.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAADwv0kAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Pages\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Products\\Edit.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAADwv0kAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T18:30:46.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "20251207194734_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251207194734_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251207194734_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\GestionProduitscopie\\Data\\Migrations\\20251207194734_InitialCreate.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251207194734_InitialCreate.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T18:30:46.892Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+@{
+    ViewData["Title"] = "Erreur";
+}
+
+<h1 class="text-danger">Erreur</h1>
+<h2 class="text-danger">Une erreur s'est produite lors du traitement de votre demande.</h2>
+
+<div class="alert alert-danger">
+    <h4>Que s'est-il passé ?</h4>
+    <p>Une erreur inattendue s'est produite. Nos équipes techniques ont été automatiquement notifiées.</p>
+</div>
+
+<div class="mt-4">
+    <h4>Que pouvez-vous faire ?</h4>
+    <ul>
+        <li>Retourner à la <a asp-controller="Home" asp-action="Index">page d'accueil</a></li>
+        <li>Vérifier votre <a asp-controller="Panier" asp-action="Index">panier</a></li>
+        <li>Consulter vos <a asp-controller="Commandes" asp-action="Index">commandes</a></li>
+        <li>Contacter notre support si le problème persiste</li>
+    </ul>
+</div>
+
+<div class="mt-4">
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary">
+        <i class="fas fa-home"></i> Retour à l'accueil
+    </a>
+</div>

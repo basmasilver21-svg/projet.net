@@ -1,240 +1,256 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\",
+  "WorkspaceRootPath": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\fournisseurs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\fournisseurs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\data\\migrations\\20251213131119_fixcommandeitemrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251213131119_fixcommandeitemrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\checkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\checkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\commandes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\commandes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\services\\panierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\panierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\views\\commandes\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:views\\commandes\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\commandeconfirmee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandeconfirmee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\script_creation_base_donnees.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:script_creation_base_donnees.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\panier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\panier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\panier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\panier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\models\\panieritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\panieritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\services\\roleinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\roleinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\commandeconfirmee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandeconfirmee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\data\\migrations\\20251213131119_fixcommandeitemrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251213131119_fixcommandeitemrelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\checkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\checkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\services\\panierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\panierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\commandeconfirmee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandeconfirmee.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\panier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\panier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\panier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\panier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\models\\panieritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\panieritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\panier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\services\\roleinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\roleinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:services\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\commandeconfirmee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\commandeconfirmee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\models\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\models\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\data\\migrations\\20251209184659_updatecommanderelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\data\\migrations\\20251209184659_updatecommanderelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251209184659_updatecommanderelations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\data\\migrations\\20251208163705_addcommandetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\data\\migrations\\20251208163705_addcommandetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251208163705_addcommandetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\ajouteraupanier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\ajouteraupanier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\ajouteraupanier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\ajouteraupanier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\ajouteraupanier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\ajouteraupanier.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:pages\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\data\\migrations\\20251207194734_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\data\\migrations\\20251207194734_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251207194734_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\desktop\\gestionproduits1\\data\\migrations\\20251209190108_updatedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\data\\migrations\\20251209190108_updatedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:data\\migrations\\20251209190108_updatedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|c:\\users\\bassoma\\documents\\kiro\\gestionproduits3\\script_creation_base_donnees.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{0E7CD1ED-F17E-4C8D-8FD4-2D701C1A723E}|GestionProduits.csproj|solutionrelative:script_creation_base_donnees.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
     }
   ],
   "DocumentGroupContainers": [
@@ -244,15 +260,79 @@
       "DocumentGroups": [
         {
           "DockedHeight": 271,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Fournisseurs\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Fournisseurs\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Fournisseurs\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Fournisseurs\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:34:42.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Views\\Commandes\\Admin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Commandes\\Admin.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Views\\Commandes\\Admin.cshtml",
+              "RelativeToolTip": "Views\\Commandes\\Admin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:34:08.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Script_Creation_Base_Donnees.sql ",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Script_Creation_Base_Donnees.sql",
+              "RelativeDocumentMoniker": "Script_Creation_Base_Donnees.sql",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Script_Creation_Base_Donnees.sql",
+              "RelativeToolTip": "Script_Creation_Base_Donnees.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-01T18:17:05.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Commandes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Commandes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Commandes\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Commandes\\Index.cshtml",
+              "ViewState": "AgIAAEABAAAAAAAAAAAswFQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T17:35:55.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Commandes\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Commandes\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Commandes\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Commandes\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T17:35:57.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "20251213131119_FixCommandeItemRelations.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
               "RelativeToolTip": "Data\\Migrations\\20251213131119_FixCommandeItemRelations.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -260,420 +340,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Commandes\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Commandes\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Commandes\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Commandes\\Index.cshtml",
-              "ViewState": "AgIAAEABAAAAAAAAAAAswFQBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-08T17:35:55.649Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Commandes\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Commandes\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Commandes\\Index.cshtml.cs",
-              "RelativeToolTip": "Pages\\Commandes\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAABnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T17:35:57.982Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Checkout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Checkout.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Checkout.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Checkout.cshtml",
-              "RelativeToolTip": "Pages\\Checkout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-08T16:21:10.765Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "Data\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T19:37:03.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-07T19:37:03.755Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "PanierService.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Services\\PanierService.cs",
-              "RelativeDocumentMoniker": "Services\\PanierService.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Services\\PanierService.cs",
-              "RelativeToolTip": "Services\\PanierService.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAUwGsAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:12:13.455Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Checkout.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Checkout.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Checkout.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Checkout.cshtml.cs",
-              "RelativeToolTip": "Pages\\Checkout.cshtml.cs",
-              "ViewState": "AgIAAMoAAAAAAAAAAAAcwOQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:21:23.226Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CommandeConfirmee.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\CommandeConfirmee.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\CommandeConfirmee.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\CommandeConfirmee.cshtml.cs",
-              "RelativeToolTip": "Pages\\CommandeConfirmee.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:49:06.625Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Index.cshtml.cs",
-              "RelativeToolTip": "Pages\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T17:38:35.003Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Panier.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Panier.cshtml.cs",
-              "RelativeDocumentMoniker": "Pages\\Panier.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Panier.cshtml.cs",
-              "RelativeToolTip": "Pages\\Panier.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:20:16.613Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Panier.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Panier.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Panier.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Panier.cshtml",
-              "RelativeToolTip": "Pages\\Panier.cshtml",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAswNEAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-08T16:19:47.367Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Commande.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Commande.cs",
-              "RelativeDocumentMoniker": "Models\\Commande.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Commande.cs",
-              "RelativeToolTip": "Models\\Commande.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:08:57.838Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "PanierItem.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\PanierItem.cs",
-              "RelativeDocumentMoniker": "Models\\PanierItem.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\PanierItem.cs",
-              "RelativeToolTip": "Models\\PanierItem.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:05:18.262Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Panier.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Panier.cs",
-              "RelativeDocumentMoniker": "Models\\Panier.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Panier.cs",
-              "RelativeToolTip": "Models\\Panier.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:06:53.707Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Index.cshtml",
-              "RelativeToolTip": "Pages\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T10:19:13.859Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "Models\\Product.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Product.cs",
-              "RelativeToolTip": "Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T19:35:55.044Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "site.js",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\js\\site.js",
-              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\js\\site.js",
-              "RelativeToolTip": "wwwroot\\js\\site.js",
-              "ViewState": "AgIAAA8CAAAAAAAAAAAiwCgCAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-12-07T23:46:32.409Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAI4AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-07T19:53:34.62Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "products.js",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\js\\products.js",
-              "RelativeDocumentMoniker": "wwwroot\\js\\products.js",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\js\\products.js",
-              "RelativeToolTip": "wwwroot\\js\\products.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-12-08T00:06:45.817Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "Pages\\Privacy.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Privacy.cshtml",
-              "RelativeToolTip": "Pages\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T10:19:21.476Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ViewState": "AgIAAKUAAAAAAAAAAAAYwLoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-07T23:05:53.039Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ViewState": "AgIAAJ8AAAAAAAAAAAAYwLMAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-07T23:06:51.12Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "wwwroot\\css\\site.css",
-              "ViewState": "AgIAAB0CAAAAAAAAAADwv7cCAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-07T19:56:15.87Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "serviceDependencies.json",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Properties\\serviceDependencies.json",
-              "RelativeDocumentMoniker": "Properties\\serviceDependencies.json",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Properties\\serviceDependencies.json",
-              "RelativeToolTip": "Properties\\serviceDependencies.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T23:45:15.513Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "bootstrap.css",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
-              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
-              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-09T23:45:43.953Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "bootstrap-grid.css",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
-              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
-              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
-              "ViewState": "AgIAAIQTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-09T23:45:46.448Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "bootstrap-utilities.css",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
-              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
-              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-09T23:46:07.808Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "bootstrap-reboot.css",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
-              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
-              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-09T23:46:00.737Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T23:45:08.278Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "RoleInitializer.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Services\\RoleInitializer.cs",
-              "RelativeDocumentMoniker": "Services\\RoleInitializer.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Services\\RoleInitializer.cs",
-              "RelativeToolTip": "Services\\RoleInitializer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-09T23:44:40.191Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "ImageService.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Services\\ImageService.cs",
-              "RelativeDocumentMoniker": "Services\\ImageService.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Services\\ImageService.cs",
-              "RelativeToolTip": "Services\\ImageService.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-09T23:44:20.633Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "CommandeConfirmee.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\CommandeConfirmee.cshtml",
-              "RelativeDocumentMoniker": "Pages\\CommandeConfirmee.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\CommandeConfirmee.cshtml",
-              "RelativeToolTip": "Pages\\CommandeConfirmee.cshtml",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAAAE4AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-08T16:48:53.314Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T16:13:03.881Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 58,
-              "Title": "IPanierService.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
-              "RelativeDocumentMoniker": "..\\..\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
-              "RelativeToolTip": "..\\..\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-09T18:53:02.148Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "Logout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
-              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-09T23:34:53.706Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
               "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -681,23 +364,395 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 5,
               "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-09T23:35:30.161Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 10,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Checkout.cshtml",
+              "RelativeToolTip": "Pages\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T16:21:10.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PanierService.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Services\\PanierService.cs",
+              "RelativeDocumentMoniker": "Services\\PanierService.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Services\\PanierService.cs",
+              "RelativeToolTip": "Services\\PanierService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwGsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:12:13.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Checkout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Checkout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Checkout.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Checkout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Checkout.cshtml.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAcwOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:21:23.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CommandeConfirmee.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\CommandeConfirmee.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CommandeConfirmee.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\CommandeConfirmee.cshtml.cs",
+              "RelativeToolTip": "Pages\\CommandeConfirmee.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:49:06.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:38:35.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Panier.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Panier.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Panier.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Panier.cshtml.cs",
+              "RelativeToolTip": "Pages\\Panier.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:20:16.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Panier.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Panier.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Panier.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Panier.cshtml",
+              "RelativeToolTip": "Pages\\Panier.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAswNEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T16:19:47.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Commande.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Commande.cs",
+              "RelativeDocumentMoniker": "Models\\Commande.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Commande.cs",
+              "RelativeToolTip": "Models\\Commande.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:08:57.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PanierItem.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\PanierItem.cs",
+              "RelativeDocumentMoniker": "Models\\PanierItem.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\PanierItem.cs",
+              "RelativeToolTip": "Models\\PanierItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:05:18.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Panier.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Panier.cs",
+              "RelativeDocumentMoniker": "Models\\Panier.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Panier.cs",
+              "RelativeToolTip": "Models\\Panier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:06:53.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T10:19:13.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:35:55.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAA8CAAAAAAAAAAAiwCgCAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-07T23:46:32.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAI4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T19:53:34.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "products.js",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\js\\products.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\products.js",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\js\\products.js",
+              "RelativeToolTip": "wwwroot\\js\\products.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-08T00:06:45.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T10:19:21.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAYwLoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T23:05:53.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAYwLMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T23:06:51.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAB0CAAAAAAAAAADwv7cCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-07T19:56:15.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "serviceDependencies.json",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Properties\\serviceDependencies.json",
+              "RelativeDocumentMoniker": "Properties\\serviceDependencies.json",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Properties\\serviceDependencies.json",
+              "RelativeToolTip": "Properties\\serviceDependencies.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T23:45:15.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T23:45:43.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAIQTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T23:45:46.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T23:46:07.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "bootstrap-reboot.css",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeToolTip": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T23:46:00.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T23:45:08.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RoleInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Services\\RoleInitializer.cs",
+              "RelativeDocumentMoniker": "Services\\RoleInitializer.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Services\\RoleInitializer.cs",
+              "RelativeToolTip": "Services\\RoleInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:44:40.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Services\\ImageService.cs",
+              "RelativeDocumentMoniker": "Services\\ImageService.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Services\\ImageService.cs",
+              "RelativeToolTip": "Services\\ImageService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:44:20.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CommandeConfirmee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\CommandeConfirmee.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CommandeConfirmee.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\CommandeConfirmee.cshtml",
+              "RelativeToolTip": "Pages\\CommandeConfirmee.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAE4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T16:48:53.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T16:13:03.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IPanierService.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "RelativeDocumentMoniker": "..\\..\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "RelativeToolTip": "..\\..\\DOTNET\\GestionProduits\\Services\\IPanierService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:53:02.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T23:34:53.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Index.cshtml",
               "RelativeDocumentMoniker": "Pages\\Products\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Index.cshtml",
               "RelativeToolTip": "Pages\\Products\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -705,11 +760,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 39,
               "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Products\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Index.cshtml.cs",
               "RelativeToolTip": "Pages\\Products\\Index.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -717,11 +772,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 41,
               "Title": "Fournisseur.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Fournisseur.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Fournisseur.cs",
               "RelativeDocumentMoniker": "Models\\Fournisseur.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Fournisseur.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Fournisseur.cs",
               "RelativeToolTip": "Models\\Fournisseur.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -729,11 +784,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 42,
               "Title": "Categorie.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Categorie.cs",
               "RelativeDocumentMoniker": "Models\\Categorie.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Models\\Categorie.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Models\\Categorie.cs",
               "RelativeToolTip": "Models\\Categorie.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -741,11 +796,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 43,
               "Title": "20251209184659_UpdateCommandeRelations.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
               "RelativeToolTip": "Data\\Migrations\\20251209184659_UpdateCommandeRelations.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -753,11 +808,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 60,
               "Title": "20251209190108_UpdateDatabase.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251209190108_UpdateDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251209190108_UpdateDatabase.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251209190108_UpdateDatabase.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251209190108_UpdateDatabase.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251209190108_UpdateDatabase.cs",
               "RelativeToolTip": "Data\\Migrations\\20251209190108_UpdateDatabase.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -765,11 +820,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 44,
               "Title": "20251208163705_AddCommandeTables.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251208163705_AddCommandeTables.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251208163705_AddCommandeTables.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251208163705_AddCommandeTables.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251208163705_AddCommandeTables.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251208163705_AddCommandeTables.cs",
               "RelativeToolTip": "Data\\Migrations\\20251208163705_AddCommandeTables.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -777,11 +832,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 45,
               "Title": "Delete.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Delete.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Products\\Delete.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Delete.cshtml.cs",
               "RelativeToolTip": "Pages\\Products\\Delete.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -789,11 +844,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 46,
               "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Delete.cshtml",
               "RelativeDocumentMoniker": "Pages\\Products\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Delete.cshtml",
               "RelativeToolTip": "Pages\\Products\\Delete.cshtml",
               "ViewState": "AgIAAAABAAAAAAAAAAAAwBUBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -801,11 +856,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 47,
               "Title": "AjouterAuPanier.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\AjouterAuPanier.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\AjouterAuPanier.cshtml",
               "RelativeDocumentMoniker": "Pages\\Products\\AjouterAuPanier.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\AjouterAuPanier.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\AjouterAuPanier.cshtml",
               "RelativeToolTip": "Pages\\Products\\AjouterAuPanier.cshtml",
               "ViewState": "AgIAAKMAAAAAAAAAAAAQwLoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -813,11 +868,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 48,
               "Title": "AjouterAuPanier.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\AjouterAuPanier.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\AjouterAuPanier.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Products\\AjouterAuPanier.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\AjouterAuPanier.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\AjouterAuPanier.cshtml.cs",
               "RelativeToolTip": "Pages\\Products\\AjouterAuPanier.cshtml.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAQwFgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -825,23 +880,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 59,
               "Title": "ProductsTests.cs",
               "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
-              "RelativeDocumentMoniker": "..\\..\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
               "ToolTip": "C:\\Users\\Bassoma\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
-              "RelativeToolTip": "..\\..\\Documents\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
+              "RelativeToolTip": "..\\..\\DOTNET\\GestionProduits\\Tests\\ProductsTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-07T19:57:23.502Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 50,
               "Title": "Register.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "ViewState": "AgIAAHAAAAAAAAAAAAAkwIkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -849,11 +904,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 49,
               "Title": "Login.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "ViewState": "AgIAADYAAAAAAAAAAAAmwE8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -861,11 +916,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 51,
               "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Shared\\_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "Pages\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Shared\\_LoginPartial.cshtml",
               "RelativeToolTip": "Pages\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAMAAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -873,11 +928,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 52,
               "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Edit.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Products\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Edit.cshtml.cs",
               "RelativeToolTip": "Pages\\Products\\Edit.cshtml.cs",
               "ViewState": "AgIAADEAAAAAAAAAAADwv0gAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -885,11 +940,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 53,
               "Title": "Details.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Details.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Products\\Details.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Details.cshtml.cs",
               "RelativeToolTip": "Pages\\Products\\Details.cshtml.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -897,11 +952,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 54,
               "Title": "Create.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Create.cshtml.cs",
               "RelativeDocumentMoniker": "Pages\\Products\\Create.cshtml.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Create.cshtml.cs",
               "RelativeToolTip": "Pages\\Products\\Create.cshtml.cs",
               "ViewState": "AgIAABQAAAAAAAAAAADwvysAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -909,11 +964,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 55,
               "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Create.cshtml",
               "RelativeDocumentMoniker": "Pages\\Products\\Create.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Create.cshtml",
               "RelativeToolTip": "Pages\\Products\\Create.cshtml",
               "ViewState": "AgIAACoAAAAAAAAAAADwv0MAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -921,11 +976,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 56,
               "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Details.cshtml",
               "RelativeDocumentMoniker": "Pages\\Products\\Details.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Details.cshtml",
               "RelativeToolTip": "Pages\\Products\\Details.cshtml",
               "ViewState": "AgIAADIAAAAAAAAAAADwv0kAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -933,11 +988,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 57,
               "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Edit.cshtml",
               "RelativeDocumentMoniker": "Pages\\Products\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Pages\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Pages\\Products\\Edit.cshtml",
               "RelativeToolTip": "Pages\\Products\\Edit.cshtml",
               "ViewState": "AgIAADAAAAAAAAAAAADwv0kAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -945,11 +1000,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 58,
               "Title": "20251207194734_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251207194734_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251207194734_InitialCreate.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251207194734_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Bassoma\\Desktop\\GestionProduits1\\Data\\Migrations\\20251207194734_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Bassoma\\Documents\\kiro\\GestionProduits3\\Data\\Migrations\\20251207194734_InitialCreate.cs",
               "RelativeToolTip": "Data\\Migrations\\20251207194734_InitialCreate.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

@@ -1,0 +1,238 @@
+@model IEnumerable<Commande>
+@{
+    ViewData["Title"] = "Administration - Toutes les commandes";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1><i class="fas fa-cog"></i> @ViewData["Title"]</h1>
+    <div class="badge bg-primary fs-6">
+        @(Model?.Count() ?? 0) commande(s)
+    </div>
+</div>
+
+<!-- Filtres de recherche -->
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" class="row g-3">
+            <div class="col-md-3">
+                <label for="searchString" class="form-label">Rechercher</label>
+                <input type="text" class="form-control" id="searchString" name="searchString" 
+                       value="@ViewBag.SearchString" placeholder="Numéro, nom, email...">
+            </div>
+            <div class="col-md-3">
+                <label for="statut" class="form-label">Statut</label>
+                <select class="form-select" id="statut" name="statut">
+                    <option value="">Tous les statuts</option>
+                    <option value="EnAttente" selected="@(ViewBag.Statut == "EnAttente")">En attente</option>
+                    <option value="Confirmee" selected="@(ViewBag.Statut == "Confirmee")">Confirmée</option>
+                    <option value="Expedition" selected="@(ViewBag.Statut == "Expedition")">En expédition</option>
+                    <option value="Livree" selected="@(ViewBag.Statut == "Livree")">Livrée</option>
+                    <option value="Annulee" selected="@(ViewBag.Statut == "Annulee")">Annulée</option>
+                </select>
+            </div>
+            <div class="col-md-6 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary me-2">
+                    <i class="fas fa-search"></i> Rechercher
+                </button>
+                <a asp-action="Admin" class="btn btn-outline-secondary">
+                    <i class="fas fa-times"></i> Effacer
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Statistiques rapides -->
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card bg-warning text-dark">
+            <div class="card-body text-center">
+                <i class="fas fa-clock fa-2x mb-2"></i>
+                <h5>@(Model?.Count(c => c.Statut == StatutCommande.EnAttente) ?? 0)</h5>
+                <small>En attente</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-info text-white">
+            <div class="card-body text-center">
+                <i class="fas fa-check fa-2x mb-2"></i>
+                <h5>@(Model?.Count(c => c.Statut == StatutCommande.Confirmee) ?? 0)</h5>
+                <small>Confirmées</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-primary text-white">
+            <div class="card-body text-center">
+                <i class="fas fa-shipping-fast fa-2x mb-2"></i>
+                <h5>@(Model?.Count(c => c.Statut == StatutCommande.Expedition) ?? 0)</h5>
+                <small>En expédition</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card bg-success text-white">
+            <div class="card-body text-center">
+                <i class="fas fa-home fa-2x mb-2"></i>
+                <h5>@(Model?.Count(c => c.Statut == StatutCommande.Livree) ?? 0)</h5>
+                <small>Livrées</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Liste des commandes -->
+@if (Model != null && Model.Any())
+{
+    <div class="card">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Numéro</th>
+                            <th>Client</th>
+                            <th>Date</th>
+                            <th>Statut</th>
+                            <th class="text-end">Total</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var commande in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <strong>@commande.NumeroCommande</strong>
+                                    @if (commande.Items != null)
+                                    {
+                                        <br><small class="text-muted">@commande.Items.Count() article(s)</small>
+                                    }
+                                </td>
+                                <td>
+                                    <strong>@commande.NomComplet</strong>
+                                    <br><small class="text-muted">@commande.Email</small>
+                                </td>
+                                <td>
+                                    @commande.DateCommande.ToString("dd/MM/yyyy")
+                                    <br><small class="text-muted">@commande.DateCommande.ToString("HH:mm")</small>
+                                </td>
+                                <td>
+                                    <span class="badge @(commande.Statut switch {
+                                        StatutCommande.EnAttente => "bg-warning",
+                                        StatutCommande.Confirmee => "bg-info",
+                                        StatutCommande.Expedition => "bg-primary",
+                                        StatutCommande.Livree => "bg-success",
+                                        StatutCommande.Annulee => "bg-danger",
+                                        _ => "bg-secondary"
+                                    })">
+                                        @commande.StatutTexte
+                                    </span>
+                                </td>
+                                <td class="text-end">
+                                    <strong>@((commande.Total * 1.2m).ToString("C"))</strong>
+                                </td>
+                                <td>
+                                    <div class="btn-group" role="group">
+                                        <a asp-action="Details" asp-route-id="@commande.CommandeId" 
+                                           class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-eye"></i>
+                                        </a>
+                                        
+                                        @if (commande.Statut != StatutCommande.Annulee && commande.Statut != StatutCommande.Livree)
+                                        {
+                                            <div class="btn-group" role="group">
+                                                <button type="button" class="btn btn-outline-secondary btn-sm dropdown-toggle" 
+                                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                                    <i class="fas fa-edit"></i>
+                                                </button>
+                                                <ul class="dropdown-menu">
+                                                    @if (commande.Statut == StatutCommande.EnAttente)
+                                                    {
+                                                        <li>
+                                                            <form asp-action="UpdateStatut" method="post" class="d-inline">
+                                                                <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                                <input type="hidden" name="statut" value="@StatutCommande.Confirmee" />
+                                                                <button type="submit" class="dropdown-item">
+                                                                    <i class="fas fa-check text-info"></i> Confirmer
+                                                                </button>
+                                                            </form>
+                                                        </li>
+                                                    }
+                                                    @if (commande.Statut == StatutCommande.Confirmee)
+                                                    {
+                                                        <li>
+                                                            <form asp-action="UpdateStatut" method="post" class="d-inline">
+                                                                <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                                <input type="hidden" name="statut" value="@StatutCommande.Expedition" />
+                                                                <button type="submit" class="dropdown-item">
+                                                                    <i class="fas fa-shipping-fast text-primary"></i> Expédier
+                                                                </button>
+                                                            </form>
+                                                        </li>
+                                                    }
+                                                    @if (commande.Statut == StatutCommande.Expedition)
+                                                    {
+                                                        <li>
+                                                            <form asp-action="UpdateStatut" method="post" class="d-inline">
+                                                                <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                                <input type="hidden" name="statut" value="@StatutCommande.Livree" />
+                                                                <button type="submit" class="dropdown-item">
+                                                                    <i class="fas fa-home text-success"></i> Marquer livrée
+                                                                </button>
+                                                            </form>
+                                                        </li>
+                                                    }
+                                                    <li><hr class="dropdown-divider"></li>
+                                                    <li>
+                                                        <form asp-action="UpdateStatut" method="post" class="d-inline">
+                                                            <input type="hidden" name="id" value="@commande.CommandeId" />
+                                                            <input type="hidden" name="statut" value="@StatutCommande.Annulee" />
+                                                            <button type="submit" class="dropdown-item text-danger"
+                                                                    onclick="return confirm('Annuler cette commande ?')">
+                                                                <i class="fas fa-times"></i> Annuler
+                                                            </button>
+                                                        </form>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        }
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Pagination -->
+    @if (ViewBag.TotalPages > 1)
+    {
+        <nav aria-label="Navigation des pages" class="mt-4">
+            <ul class="pagination justify-content-center">
+                @for (int i = 1; i <= ViewBag.TotalPages; i++)
+                {
+                    <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                        <a class="page-link" asp-action="Admin" 
+                           asp-route-page="@i" 
+                           asp-route-searchString="@ViewBag.SearchString"
+                           asp-route-statut="@ViewBag.Statut">@i</a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    }
+}
+else
+{
+    <div class="text-center">
+        <div class="mb-4">
+            <i class="fas fa-inbox fa-5x text-muted"></i>
+        </div>
+        <h3>Aucune commande trouvée</h3>
+        <p class="lead text-muted">Aucune commande ne correspond aux critères de recherche.</p>
+    </div>
+}
